@@ -1,0 +1,22 @@
+# Nmap 7.99 scan initiated Wed Aug 12 13:24:42 2026 as: /usr/lib/nmap/nmap --privileged -vvv -p 22,80 -4 -n -Pn -sV -sC -oN Theguestbook.nmap 10.65.153.57
+Nmap scan report for 10.65.153.57
+Host is up, received user-set (0.065s latency).
+Scanned at 2026-08-12 13:24:42 EDT for 8s
+
+PORT   STATE SERVICE REASON         VERSION
+22/tcp open  ssh     syn-ack ttl 62 OpenSSH 9.6p1 Ubuntu 3ubuntu13.5 (Ubuntu Linux; protocol 2.0)
+| ssh-hostkey: 
+|   256 4e:eb:03:a5:37:db:3b:b0:75:71:79:05:4c:5c:60:7c (ECDSA)
+| ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBNV8LnyRMw/q8h/LD+WXpLFPdVbGpeyTlV7JQojgcT9WFG1p4IKF4NzT57dNtIH6DMBvR8sjuTmZvI8smcklfMI=
+|   256 2c:9b:c5:e4:99:4c:94:09:9b:9c:c8:c2:3f:c4:a4:5d (ED25519)
+|_ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIPXMskEXzch1lp1MCNB7YwZeLp2fy33qdY8gm0VyD1wc
+80/tcp open  http    syn-ack ttl 62 Gunicorn
+| http-methods: 
+|_  Supported Methods: HEAD GET OPTIONS
+|_http-title: Byte Lotus \xE2\x80\x94 Guestbook
+|_http-server-header: gunicorn
+Service Info: OS: Linux; CPE: cpe:/o:linux:linux_kernel
+
+Read data files from: /usr/share/nmap
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Wed Aug 12 13:24:50 2026 -- 1 IP address (1 host up) scanned in 8.97 seconds

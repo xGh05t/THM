@@ -1,0 +1,21 @@
+# Nmap 7.99 scan initiated Sun Aug  2 16:27:29 2026 as: /usr/lib/nmap/nmap --privileged -vvv -p 22,80 -4 -n -Pn -sV -sC -oN Donotdisturb.nmap 10.66.129.0
+Nmap scan report for 10.66.129.0
+Host is up, received user-set (0.027s latency).
+Scanned at 2026-08-02 16:27:30 EDT for 7s
+
+PORT   STATE SERVICE REASON         VERSION
+22/tcp open  ssh     syn-ack ttl 62 OpenSSH 9.6p1 Ubuntu 3ubuntu13.18 (Ubuntu Linux; protocol 2.0)
+| ssh-hostkey: 
+|   256 cc:10:55:de:7d:4e:93:f7:2c:01:36:8a:82:c4:db:f4 (ECDSA)
+| ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBJoab82LzUemOrbq6/cU3Zo4Tafmgpb+do7sMdNkrLca1QnwINW5VXyryXO7g4dxznuOXrmrvFYY5x6RPdc7WRU=
+|   256 3c:17:ff:f0:06:81:42:af:7c:46:b3:25:b8:82:26:60 (ED25519)
+|_ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIJIkfuIJga6zSemmvp1Vm4SDaTuVUmZ0L40yc3QC6cQ5
+80/tcp open  http    syn-ack ttl 62 Node.js (Express middleware)
+| http-methods: 
+|_  Supported Methods: GET HEAD POST OPTIONS
+|_http-title: Byte Lotus &mdash; Poolside
+Service Info: OS: Linux; CPE: cpe:/o:linux:linux_kernel
+
+Read data files from: /usr/share/nmap
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Sun Aug  2 16:27:37 2026 -- 1 IP address (1 host up) scanned in 7.73 seconds

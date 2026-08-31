@@ -1,0 +1,24 @@
+# Nmap 7.99 scan initiated Thu Aug  6 15:29:29 2026 as: /usr/lib/nmap/nmap --privileged -vvv -p 22,80 -4 -n -Pn -sV -sC -oN Infinitypool.nmap 10.67.158.195
+Nmap scan report for 10.67.158.195
+Host is up, received user-set (0.028s latency).
+Scanned at 2026-08-06 15:29:29 EDT for 11s
+
+PORT   STATE SERVICE REASON         VERSION
+22/tcp open  ssh     syn-ack ttl 62 OpenSSH 9.6p1 Ubuntu 3ubuntu13.18 (Ubuntu Linux; protocol 2.0)
+| ssh-hostkey: 
+|   256 a1:2a:78:99:00:be:93:21:e8:f6:ce:e9:78:4d:14:b7 (ECDSA)
+| ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBKj7aKDLovuf1zB6/CUP8AhOTpiuWMdoK932p9kgNYz8HlsA30t4wFerhAm1rh8R4+x+SfYAgO2gcSxB9otri84=
+|   256 f9:a3:24:a3:e6:57:c4:ca:4e:13:e4:b4:0f:4c:3c:22 (ED25519)
+|_ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIIpc7nDXVLkwlzhpSwUCQIh913n6jmfxX8hcEbtFumJE
+80/tcp open  http    syn-ack ttl 62 Gunicorn
+| http-methods: 
+|_  Supported Methods: HEAD OPTIONS GET
+|_http-server-header: gunicorn
+| http-robots.txt: 2 disallowed entries 
+|_/internal/ /status
+|_http-title: Byte Lotus &mdash; Stay Noticed
+Service Info: OS: Linux; CPE: cpe:/o:linux:linux_kernel
+
+Read data files from: /usr/share/nmap
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Thu Aug  6 15:29:40 2026 -- 1 IP address (1 host up) scanned in 11.71 seconds

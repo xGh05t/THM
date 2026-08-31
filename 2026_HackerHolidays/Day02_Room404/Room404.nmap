@@ -1,0 +1,27 @@
+# Nmap 7.99 scan initiated Tue Jul 28 13:12:24 2026 as: /usr/lib/nmap/nmap --privileged -vvv -p 22,8080 -4 -n -Pn -sV -sC -oN Room404.nmap 10.67.147.247
+Nmap scan report for 10.67.147.247
+Host is up, received user-set (0.050s latency).
+Scanned at 2026-07-28 13:12:24 EDT for 8s
+
+PORT     STATE SERVICE REASON         VERSION
+22/tcp   open  ssh     syn-ack ttl 62 OpenSSH 9.6p1 Ubuntu 3ubuntu13.16 (Ubuntu Linux; protocol 2.0)
+| ssh-hostkey: 
+|   256 72:27:13:fc:23:f5:a2:21:50:19:46:75:ad:58:c3:f7 (ECDSA)
+| ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBAPUWY2K4eBlIreDzfry/tmvttuCoeJG6bCzkzUwZ2ZVC0i9pRURvDMNnFsQwVQyYNl3PAfO0v5xxO0p5T1miEU=
+|   256 a8:1c:86:9f:67:4a:94:38:51:e9:3b:df:e2:9a:3f:42 (ED25519)
+|_ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAII+JUn/eYVV86MtrCOtoLr8PT2Nj1cMav43EkWk8w+O5
+8080/tcp open  http    syn-ack ttl 62 Werkzeug httpd 3.0.1 (Python 3.12.3)
+|_http-server-header: Werkzeug/3.0.1 Python/3.12.3
+| http-methods: 
+|_  Supported Methods: GET HEAD OPTIONS
+|_http-title: Byte Lotus &mdash; Stay Noticed
+| http-git: 
+|   10.67.147.247:8080/.git/
+|     Git repository found!
+|     Repository description: Unnamed repository; edit this file 'description' to name the...
+|_    Last commit message: initial Byte Lotus guest platform 
+Service Info: OS: Linux; CPE: cpe:/o:linux:linux_kernel
+
+Read data files from: /usr/share/nmap
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Tue Jul 28 13:12:32 2026 -- 1 IP address (1 host up) scanned in 8.37 seconds

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ponzi Portfolio — Dashboard</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body class="dashboard-page">
+  <nav class="navbar">
+    <div class="nav-brand">
+      <span class="logo-icon">🪙</span> Ponzi Portfolio
+    </div>
+    <div class="nav-actions">
+      <span id="nav-username" class="nav-username"></span>
+      <button id="logout-btn" class="btn btn-secondary btn-sm">Logout</button>
+    </div>
+  </nav>
+
+  <main class="dashboard-main">
+    <div class="balance-card">
+      <div class="balance-label">Portfolio Balance</div>
+      <div class="balance-amount"><span id="balance">—</span> <span class="currency">PONZI</span></div>
+      <div class="tier-badge" id="tier-badge">Loading...</div>
+    </div>
+
+    <div class="card prices-card">
+      <h2 class="card-title">Market Prices</h2>
+      <table id="prices-table" class="prices-table">
+        <thead>
+          <tr><th>Symbol</th><th>Price (USD)</th></tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </div>
+
+    <div class="card staking-card">
+      <h2 class="card-title">Staking Rewards</h2>
+      <p class="staking-desc">Earn <strong>50 PONZI</strong> every 24 hours by claiming your staking reward.</p>
+      <div id="claim-status" class="claim-status"></div>
+      <button id="claim-btn" class="btn btn-primary" disabled>Claim Reward</button>
+    </div>
+
+    <div class="card vault-card">
+      <h2 class="card-title">Whale Vault</h2>
+      <p class="vault-desc">Reach <strong>150 PONZI</strong> to unlock the Whale Vault and claim your exclusive reward.</p>
+      <div id="vault-progress" class="vault-progress">
+        <div class="progress-bar">
+          <div id="progress-fill" class="progress-fill" style="width:0%"></div>
+        </div>
+        <span id="progress-label">0 / 150 PONZI</span>
+      </div>
+      <button id="vault-btn" class="btn btn-accent" disabled>Open Vault</button>
+      <div id="vault-result" class="vault-result hidden"></div>
+    </div>
+  </main>
+
+  <script src="/js/dashboard.js"></script>
+</body>
+</html>

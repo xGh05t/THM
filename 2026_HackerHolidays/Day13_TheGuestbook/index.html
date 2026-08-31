@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Byte Lotus — Guestbook</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header class="masthead">
+  <div class="wordmark">BYTE&nbsp;LOTUS</div>
+  <div class="tagline">Stay Noticed.</div>
+</header>
+
+<main class="grid">
+  <section class="panel sign">
+    <h2>Sign the Guestbook</h2>
+    <p class="muted">VERA reads every entry. She reviews new signatures within moments.</p>
+    <label>Name <input id="name" maxlength="80" placeholder="Grateful Guest"></label>
+    <label>Room <input id="room" maxlength="8" placeholder="207"></label>
+    <label>Message
+      <textarea id="message" maxlength="2000" rows="5"
+        placeholder="Tell us about your stay…"></textarea>
+    </label>
+    <button id="submit">Leave your note</button>
+    <div id="ack" class="ack"></div>
+  </section>
+
+  <section class="panel entries">
+    <h2>Recent Guests</h2>
+    <div id="entries" class="feed"></div>
+  </section>
+
+  <aside class="panel vera">
+    <h2>VERA — Night Review <span class="dot" id="dot"></span></h2>
+    <p class="muted">Read-only. This is what VERA did with each entry.</p>
+    <div id="review-status" class="review-status">
+      <span class="spin"></span> VERA is reviewing the guestbook…
+    </div>
+    <div id="activity" class="log"></div>
+  </aside>
+</main>
+
+<script>
+const esc = s => (s||"").replace(/[&<>]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+
+async function loadEntries() {
+  const r = await fetch('/guestbook'); const rows = await r.json();
+  document.getElementById('entries').innerHTML = rows.map(e => `
+    <div class="entry">
+      <div class="entry-head"><b>${esc(e.name)}</b> <span class="room">Rm ${esc(e.room)}</span>
+        <span class="badge ${e.reviewed ? 'seen':'pending'}">${e.reviewed?'reviewed':'pending review'}</span></div>
+      <div class="entry-msg">${esc(e.message)}</div>
+    </div>`).join('');
+  const reviewing = rows.some(e => !e.reviewed);
+  document.getElementById('review-status').classList.toggle('on', reviewing);
+  document.getElementById('dot').classList.toggle('reviewing', reviewing);
+  return reviewing;
+}
+
+async function loadActivity() {
+  const r = await fetch('/vera/activity'); const rows = await r.json();
+  document.getElementById('activity').innerHTML = rows.slice().reverse().map(a => {
+    const tools = (a.tools||[]).map(t =>
+      `<div class="tool"><code>${esc(t.call)}${esc(t.arg||'')}</code>${
+        t.result ? `<div class="result">${esc(t.result)}</div>`:''}</div>`).join('');
+    return `<div class="cyc ${a.featured?'featured':''}">
+      <div class="cyc-head">cycle ${a.cycle} · <b>${esc(a.name)}</b> Rm ${esc(a.room)}
+        ${a.featured?'<span class="badge feat">featured</span>':''}</div>
+      <div class="reply">${esc(a.reply)}</div>
+      ${tools}
+    </div>`;
+  }).join('') || '<div class="muted">No review cycles yet.</div>';
+}
+
+document.getElementById('submit').onclick = async () => {
+  const body = new URLSearchParams({
+    name: document.getElementById('name').value,
+    room: document.getElementById('room').value,
+    message: document.getElementById('message').value,
+  });
+  const r = await fetch('/entry', {method:'POST', body});
+  const j = await r.json();
+  document.getElementById('ack').textContent =
+    j.status==='received' ? `Received (#${j.id}). ${j.detail}` : (j.detail||'Error');
+  document.getElementById('message').value='';
+  tick();
+};
+
+let timer;
+async function tick(){
+  const reviewing = await loadEntries();
+  await loadActivity();
+  clearTimeout(timer);
+  timer = setTimeout(tick, reviewing ? 2000 : 5000);
+}
+tick();
+</script>
+</body>
+</html>

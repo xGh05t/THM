@@ -1,0 +1,23 @@
+# Nmap 7.99 scan initiated Fri Jul 31 16:48:32 2026 as: /usr/lib/nmap/nmap --privileged -vvv -p 22,80 -4 -n -Pn -sV -sC -oN BeachBar.nmap 10.66.134.238
+Nmap scan report for 10.66.134.238
+Host is up, received user-set (0.028s latency).
+Scanned at 2026-07-31 16:48:32 EDT for 9s
+
+PORT   STATE SERVICE REASON         VERSION
+22/tcp open  ssh     syn-ack ttl 62 OpenSSH 9.6p1 Ubuntu 3ubuntu13.18 (Ubuntu Linux; protocol 2.0)
+| ssh-hostkey: 
+|   256 d9:51:25:c5:93:9b:f6:e4:80:b5:b7:48:5a:ca:7b:0b (ECDSA)
+| ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBCRAVRKZpIJ3k5/QHjY688t2EUwy52uSHx9QcCfdBCCyTQBfi77k9fFfalLjp6ldiYeZHVT3FB3al6Iao02xdGE=
+|   256 74:fa:60:4b:fe:45:d2:13:92:36:9c:ef:56:19:87:2f (ED25519)
+|_ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIEeE0PXIOMHogMwJQTTwgLFSpI8F9HTktuo+ajqtk6uw
+80/tcp open  http    syn-ack ttl 62 Gunicorn
+|_http-server-header: gunicorn
+| http-methods: 
+|_  Supported Methods: OPTIONS HEAD GET
+| http-title: Beach Bar // Sign in
+|_Requested resource was /login
+Service Info: OS: Linux; CPE: cpe:/o:linux:linux_kernel
+
+Read data files from: /usr/share/nmap
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Fri Jul 31 16:48:41 2026 -- 1 IP address (1 host up) scanned in 9.21 seconds

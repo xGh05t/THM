@@ -1,0 +1,22 @@
+# Nmap 7.99 scan initiated Mon Aug  3 15:41:27 2026 as: /usr/lib/nmap/nmap --privileged -vvv -p 22,3000 -4 -n -Pn -sV -sC -oN Towelonthesunbed.nmap 10.64.152.45
+Nmap scan report for 10.64.152.45
+Host is up, received user-set (0.030s latency).
+Scanned at 2026-08-03 15:41:27 EDT for 13s
+
+PORT     STATE SERVICE REASON         VERSION
+22/tcp   open  ssh     syn-ack ttl 62 OpenSSH 9.6p1 Ubuntu 3ubuntu13.16 (Ubuntu Linux; protocol 2.0)
+| ssh-hostkey: 
+|   256 ac:67:f5:0c:8d:74:c9:38:4e:6d:98:d2:e4:1b:38:2c (ECDSA)
+| ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBMdWI3jXOSmsiNNAEjRNqdUh7/A/KQvn2mi+7btFrtVtkUrs6t/GR8up9o/tOibuJLvtREa2O6WEbyEei46gqMM=
+|   256 4c:e5:1d:53:11:45:e7:19:0a:65:4d:7b:9f:fa:b3:b8 (ED25519)
+|_ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIID5SlmNLK0yhGveuNeyyotVjeMFKD0KWSmurjlfuwMc
+3000/tcp open  http    syn-ack ttl 62 Node.js Express framework
+| http-methods: 
+|_  Supported Methods: GET HEAD POST OPTIONS
+| http-title: Ponzi Portfolio \xE2\x80\x94 Login
+|_Requested resource was /auth/login
+Service Info: OS: Linux; CPE: cpe:/o:linux:linux_kernel
+
+Read data files from: /usr/share/nmap
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Mon Aug  3 15:41:40 2026 -- 1 IP address (1 host up) scanned in 12.87 seconds

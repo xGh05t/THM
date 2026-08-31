@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ponzi Portfolio — Login</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body class="auth-page">
+  <div class="auth-card">
+    <div class="logo">
+      <span class="logo-icon">🪙</span>
+      <h1>Ponzi Portfolio</h1>
+      <p class="tagline">Stack your bags. Claim your yield.</p>
+    </div>
+    <form id="login-form">
+      <div class="form-group">
+        <label for="username">Username</label>
+        <input type="text" id="username" name="username" autocomplete="username" required>
+      </div>
+      <div class="form-group">
+        <label for="password">Password</label>
+        <input type="password" id="password" name="password" autocomplete="current-password" required>
+      </div>
+      <div id="error-msg" class="error-msg hidden"></div>
+      <button type="submit" class="btn btn-primary">Sign In</button>
+    </form>
+    <p class="auth-link">No account? <a href="/auth/register">Register</a></p>
+  </div>
+  <script src="/js/auth.js"></script>
+  <script>
+    initAuthForm('login-form', '/auth/login');
+  </script>
+</body>
+</html>

@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shoreline Display — Byte Lotus</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <div class="wrap">
+    <div class="topbar">
+      <div class="unit">Room&nbsp;Service&nbsp;<b>/</b>&nbsp;Shoreline&nbsp;Display</div>
+      <div class="who">concierge<a href="/logout">Sign out</a></div>
+    </div>
+
+    
+      
+    
+
+    <div class="panel">
+      <h2>Bring a shell ashore</h2>
+      <p class="lede">
+        Found something on the beach? Upload it as a <b>shell</b>
+        (a <code style="font-family:var(--mono)">.zip</code> souvenir pack) to set the ambiance on the
+        in-room tablets. Each shell must contain a <b>shell.json</b> manifest
+        listing its assets (images, stylesheets).
+      </p>
+
+      <form method="post" action="/upload" enctype="multipart/form-data">
+        <label for="shell">Shell (.zip)</label>
+        <input type="file" id="shell" name="shell" accept=".zip">
+        <button type="submit">Hold it to the room's ear</button>
+      </form>
+
+      <div class="note">
+        A shell may include optional <b>automation hooks</b> — the theme worker
+        applies these for you shortly after the shell comes ashore, so you don't
+        have to touch each tablet by hand. Allowed asset types:
+        <code>png jpg gif svg css json</code>.
+      </div>
+    </div>
+
+    <div class="panel">
+      <h2>Shells on display</h2>
+      <p class="lede">Currently playing across the property's rooms.</p>
+      
+        <p class="empty">No shells on display yet.</p>
+      
+    </div>
+
+    <footer>Stay Noticed</footer>
+  </div>
+</body>
+</html>

@@ -1,0 +1,23 @@
+# Nmap 7.99 scan initiated Fri Aug  7 01:04:37 2026 as: /usr/lib/nmap/nmap --privileged -vvv -p 22,5000 -4 -n -Pn -sV -sC -oN Thehollowshell.nmap 10.65.186.81
+Nmap scan report for 10.65.186.81
+Host is up, received user-set (0.029s latency).
+Scanned at 2026-08-07 01:04:37 EDT for 7s
+
+PORT     STATE SERVICE REASON         VERSION
+22/tcp   open  ssh     syn-ack ttl 62 OpenSSH 9.6p1 Ubuntu 3ubuntu13.18 (Ubuntu Linux; protocol 2.0)
+| ssh-hostkey: 
+|   256 cf:fd:c0:d8:f4:c6:1a:6d:3e:4b:76:6d:fb:fa:22:bb (ECDSA)
+| ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBKnGrmMMNIl/KRwBBG9YJIMrzckG3e6ZKRcpL5ru4qaaQpVK3sc82sishkPAvrm0JtIqjrOBeDHFgP+MW84ZLuI=
+|   256 17:92:88:02:a8:86:cb:f0:b6:83:c6:4d:01:c7:97:99 (ED25519)
+|_ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIDko6+Y6hLouZ3cnBBf4Sjl/SoiYEU2MjWX376Djsjos
+5000/tcp open  http    syn-ack ttl 62 Gunicorn
+| http-methods: 
+|_  Supported Methods: HEAD OPTIONS GET
+| http-title: Byte Lotus \xE2\x80\x94 Room Service
+|_Requested resource was /login
+|_http-server-header: gunicorn
+Service Info: OS: Linux; CPE: cpe:/o:linux:linux_kernel
+
+Read data files from: /usr/share/nmap
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Fri Aug  7 01:04:44 2026 -- 1 IP address (1 host up) scanned in 7.69 seconds

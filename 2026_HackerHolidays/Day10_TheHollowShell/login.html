@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Byte Lotus — Room Service</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <!--
+    ───────────────────────────────────────────────────────────────
+     Byte Lotus // internal display-manager portal
+     New on the floor team? IT seeds every property with the same
+     starter login until you set your own:
+         user: concierge
+         pass: StayNoticed2024!
+     (rotate it from Settings on first sign-in — most people forget)
+    ───────────────────────────────────────────────────────────────
+  -->
+  <div class="wrap">
+    <div class="brand">
+      <div class="mark">BYTE&nbsp;<b>LOTUS</b></div>
+      <div class="tag">Stay&nbsp;Noticed&nbsp;<span class="eye">◉</span>&nbsp;Shoreline&nbsp;Display</div>
+    </div>
+
+    <div class="login-shell">
+      <div class="panel">
+        <h2>Staff sign-in</h2>
+        <p class="lede">Shoreline display manager. Authorised personnel only.</p>
+
+        
+          
+        
+
+        <form method="post" action="/login">
+          <label for="username">Staff ID</label>
+          <input type="text" id="username" name="username" autocomplete="off" autofocus>
+          <label for="password">Passphrase</label>
+          <input type="password" id="password" name="password" autocomplete="off">
+          <button type="submit">Sign in</button>
+        </form>
+      </div>
+    </div>
+
+    <footer>Byte Lotus never forgets</footer>
+  </div>
+</body>
+</html>
