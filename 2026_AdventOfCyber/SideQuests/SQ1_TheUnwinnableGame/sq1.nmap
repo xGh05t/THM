@@ -1,0 +1,22 @@
+# Nmap 7.991 scan initiated Sat Dec  5 19:45:06 2026 as: /usr/lib/nmap/nmap --privileged -vvv -p 22,31337 -4 -sC -sV -oN sq1.nmap 10.67.163.44
+Nmap scan report for 10.67.163.44
+Host is up, received reset ttl 62 (0.027s latency).
+Scanned at 2026-12-05 19:45:09 EST for 8s
+
+PORT      STATE SERVICE REASON         VERSION
+22/tcp    open  ssh     syn-ack ttl 62 OpenSSH 9.6p1 Ubuntu 3ubuntu13.5 (Ubuntu Linux; protocol 2.0)
+| ssh-hostkey: 
+|   256 55:95:ec:07:74:cc:33:f8:1a:8a:8e:df:2e:e2:b3:06 (ECDSA)
+| ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBKVQwXq4Gb/dqSTR6FKvOYvElJypNeHDG0gJ8fHldVleikFMlTV/1AHYMCHBHqJtKMPdd+XB5vezk5GL9eShQmI=
+|   256 bd:da:81:94:fc:00:ff:79:1c:b8:21:5f:bd:64:48:97 (ED25519)
+|_ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIIjQxS/T3udJJKDw++6YzV/L0VJjiLqzsRdSXMfu1psE
+31337/tcp open  http    syn-ack ttl 62 Werkzeug httpd 3.1.9 (Python 3.12.3)
+| http-methods: 
+|_  Supported Methods: OPTIONS GET HEAD
+|_http-title: Cypher Creek Ransom Portal
+|_http-server-header: Werkzeug/3.1.9 Python/3.12.3
+Service Info: OS: Linux; CPE: cpe:/o:linux:linux_kernel
+
+Read data files from: /usr/share/nmap
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Sat Dec  5 19:45:17 2026 -- 1 IP address (1 host up) scanned in 10.16 seconds

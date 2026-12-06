@@ -1,0 +1,46 @@
+#!/usr/bin/env python3
+"""
+Relay maintenance runner.
+
+The operator account is not trusted with sudo. Anything operator needs
+done that requires root gets dropped in their maintenance directory
+instead and actioned on the next pass.
+"""
+import os
+import pwd
+import stat
+import subprocess
+import time
+
+TASKS_DIR = "/home/operator/maintenance"
+OPERATOR_UID = pwd.getpwnam("operator").pw_uid
+
+
+def process_once():
+    if not os.path.isdir(TASKS_DIR):
+        return
+    for name in os.listdir(TASKS_DIR):
+        path = os.path.join(TASKS_DIR, name)
+        try:
+            st = os.lstat(path)
+        except FileNotFoundError:
+            continue
+        if not stat.S_ISREG(st.st_mode):
+            continue
+        if st.st_uid != OPERATOR_UID:
+            continue
+        time.sleep(2)
+        try:
+            subprocess.run(["/bin/bash", path], timeout=10)
+        except Exception:
+            pass
+        try:
+            os.remove(path)
+        except FileNotFoundError:
+            pass
+
+
+if __name__ == "__main__":
+    while True:
+        process_once()
+        time.sleep(3)
