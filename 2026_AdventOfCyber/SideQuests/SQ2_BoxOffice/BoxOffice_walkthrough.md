@@ -3,15 +3,49 @@ Room: https://tryhackme.com/room/sq2-box-office-4npjbgdt
 
 **Author:** xG//05t\
 **Date:** December 7, 2026\
-**Event:** Advent of Cyber 2026 Side Quests (TryHackMe)
+**Event:** Advent of Cyber 2026 Side Quests (TryHackMe)\
+**Category:** File Forensics\
+**Difficulty:** Medium\
+**Points:** 30
 
 > **Disclaimer:** This walkthrough is for educational purposes only. All work took place offline on a Kali attack box against the single file provided by the room, `challenge-1794812965658.mp4`, downloaded from the task files into `~/Desktop/2026_AdventOfCyber/SideQuests/SQ2_BoxOffice`.
 
-> **Note:** The rules of engagement scope this room to the Yeti's video message only. There is no target machine. The flag format is `ABC-DEFGH` (three letters, a hyphen, five letters), not `THM{...}`.
-
 # **The Story**
 
-Word that somebody beat the Yeti's game reaches every table in the Cypher Creek diner by morning. Then the TV cuts to static and the Bandit Yeti appears, broadcasting from the top of Mt. Ransommit with a riddle for the five red teamers stuck on his mountain. The key to the next stretch of the climb is hidden in his message. Sheriff Hashley pulls a copy off the diner's feed and slides it across the counter.
+## **Word Travels Fast**
+
+By morning, the whole diner knew. Somebody had finally beaten the game, and the name on the relay was exactly the one Sheriff Hashley had always muttered about.
+
+Then the TV over the counter cut out mid-forecast. Static, then a grin nobody in Cypher Creek needed introducing. The Bandit Yeti, broadcasting from the top of Mt. Ransommit, had a message for the five of you.
+
+> “One careless click, and down you all fell,
+Now stuck on my mountain, and freezing as well.
+The trail to the top is a gate that I guard,
+And the key that you crave, I have hidden it hard.
+But I'm feeling quite festive, so here is your start:
+This humble little message is hiding a part.
+So look deep within, it's the game that we play.
+I'll see you up top, or not, either way.”
+
+Hashley had already pulled a copy off the diner's feed. She slid it across the counter.
+
+> **Sheriff Hashley:** "He's never sent one of these before. Means you got under his fur."
+
+Whatever he's hiding, it's in that tape. Find it, and you're another 100m up the mountain.
+
+# **Objectives**
+
+1. The Yeti claims his message holds the key to the climb. Find it.
+2. Recover his code and submit it to earn the provision.
+
+# **Rules of Engagement**
+
+| Rule | Detail |
+|---|---|
+| Scope | The Yeti's video message only, downloaded from the room's Download Task Files button |
+| Target | None. There is no target machine |
+| Flag format | `ABC-DEFGH`: three letters, a hyphen, five letters. Not `THM{...}` |
+| Environment | The TryHackMe AttackBox is allowed. Getting the video onto it is up to the player |
 
 # **Summary**
 
