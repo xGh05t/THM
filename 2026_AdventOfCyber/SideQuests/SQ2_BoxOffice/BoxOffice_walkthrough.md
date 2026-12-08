@@ -19,13 +19,13 @@ By morning, the whole diner knew. Somebody had finally beaten the game, and the 
 Then the TV over the counter cut out mid-forecast. Static, then a grin nobody in Cypher Creek needed introducing. The Bandit Yeti, broadcasting from the top of Mt. Ransommit, had a message for the five of you.
 
 > “One careless click, and down you all fell,
-Now stuck on my mountain, and freezing as well.
-The trail to the top is a gate that I guard,
-And the key that you crave, I have hidden it hard.
-But I'm feeling quite festive, so here is your start:
-This humble little message is hiding a part.
-So look deep within, it's the game that we play.
-I'll see you up top, or not, either way.”
+> Now stuck on my mountain, and freezing as well.
+> The trail to the top is a gate that I guard,
+> And the key that you crave, I have hidden it hard.
+> But I'm feeling quite festive, so here is your start:
+> This humble little message is hiding a part.
+> So look deep within, it's the game that we play.
+> I'll see you up top, or not, either way.”
 
 Hashley had already pulled a copy off the diner's feed. She slid it across the counter.
 
