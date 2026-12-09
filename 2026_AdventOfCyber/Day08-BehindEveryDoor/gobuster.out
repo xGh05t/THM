@@ -1,0 +1,6 @@
+.htaccess           [33m (Status: 403)[0m [Size: 277]
+.hta                [33m (Status: 403)[0m [Size: 277]
+.htpasswd           [33m (Status: 403)[0m [Size: 277]
+admin               [36m (Status: 301)[0m [Size: 312][34m [--> http://10.64.180.45/admin/][0m
+index.html          [32m (Status: 200)[0m [Size: 5548]
+server-status       [33m (Status: 403)[0m [Size: 277]
