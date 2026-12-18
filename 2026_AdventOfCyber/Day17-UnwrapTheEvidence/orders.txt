@@ -1,0 +1,1 @@
+GET Bandits C2 server: 10.10.13.37 | disable grid lockout to restore power
