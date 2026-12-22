@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Wareville Power Grid — Operations Dashboard</title>
+  <style>
+    body { background:#0d1b2a; color:#f0e6d3; font-family:monospace; text-align:center; padding:60px; }
+    h1   { color:#ff4f4f; font-size:2.3em; }
+    .board { border:2px solid #ff4f4f; display:inline-block; padding:30px 50px; margin-top:20px; }
+    .off  { color:#ff4f4f; }
+    .warn { color:#ffd700; }
+    .tamper { color:#ff4f4f; margin-top:30px; font-weight:bold; }
+  </style>
+</head>
+<body>
+  <h1>&#9889; Wareville Power Grid &mdash; Operations Dashboard &#9889;</h1>
+  <div class="board">
+    <p class="off">[DOWN] Sector 1 — Residential North — OFFLINE</p>
+    <p class="off">[DOWN] Sector 2 — Town Centre — OFFLINE</p>
+    <p class="off">[DOWN] Sector 3 — Harbour &amp; Industrial — OFFLINE</p>
+    <p class="warn">[!!]  Grid relay node — MAINTENANCE MODE</p>
+    <p class="warn">[!!]  Control channel — RESTRICTED ACCESS</p>
+  </div>
+  <p class="tamper">// SYSTEM SEIZED BY THE GET BANDITS // lights out, Wareville //</p>
+  <p style="margin-top:20px; color:#aaa;">Wareville Power Grid Control &mdash; Authorised operators only.</p>
+  <!-- grid relay still broadcasting on UDP 40311, kill it later -->
+</body>
+</html>

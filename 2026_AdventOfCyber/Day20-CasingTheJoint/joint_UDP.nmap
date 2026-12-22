@@ -1,0 +1,52 @@
+# Nmap 7.991 scan initiated Mon Dec 21 18:20:07 2026 as: /usr/lib/nmap/nmap --privileged -vvv -p 40311 -4 -Pn -sU -sV -sC -oN joint_UDP.nmap 10.66.177.248
+Nmap scan report for 10.66.177.248
+Host is up, received user-set (0.026s latency).
+Scanned at 2026-12-21 18:20:10 EST for 103s
+
+PORT      STATE SERVICE REASON              VERSION
+40311/udp open  unknown udp-response ttl 62
+| fingerprint-strings: 
+|   DNSVersionBindReq, Help, NBTStat, ONCRPC_CALL, RPCCheck: 
+|     **** GRID RELAY BEACON **** 
+|     Wareville Power-Grid Relay Frequency 40311
+|     have found the grid relay broadcast!
+|     control channel is locked down.
+|     open the control channel (port 1225),
+|     knock in order: 24, 12, 2026
+|_    **** END TRANSMISSION ****
+1 service unrecognized despite returning data. If you know the service/version, please submit the following fingerprint at https://nmap.org/cgi-bin/submit.cgi?new-service :
+SF-Port40311-UDP:V=7.991%I=7%D=12/21%Time=6B29B42F%P=x86_64-pc-linux-gnu%r
+SF:(ONCRPC_CALL,105,"\r\n\*\*\*\*\x20GRID\x20RELAY\x20BEACON\x20\*\*\*\*\x
+SF:20\r\nWareville\x20Power-Grid\x20Relay\x20Frequency\x2040311\r\n\r\nYou
+SF:\x20have\x20found\x20the\x20grid\x20relay\x20broadcast!\r\nThe\x20contr
+SF:ol\x20channel\x20is\x20locked\x20down\.\r\n\r\nTo\x20open\x20the\x20con
+SF:trol\x20channel\x20\(port\x201225\),\r\nknock\x20in\x20order:\x2024,\x2
+SF:012,\x202026\r\n\r\n\*\*\*\*\x20END\x20TRANSMISSION\x20\*\*\*\*\r\n")%r
+SF:(RPCCheck,105,"\r\n\*\*\*\*\x20GRID\x20RELAY\x20BEACON\x20\*\*\*\*\x20\
+SF:r\nWareville\x20Power-Grid\x20Relay\x20Frequency\x2040311\r\n\r\nYou\x2
+SF:0have\x20found\x20the\x20grid\x20relay\x20broadcast!\r\nThe\x20control\
+SF:x20channel\x20is\x20locked\x20down\.\r\n\r\nTo\x20open\x20the\x20contro
+SF:l\x20channel\x20\(port\x201225\),\r\nknock\x20in\x20order:\x2024,\x2012
+SF:,\x202026\r\n\r\n\*\*\*\*\x20END\x20TRANSMISSION\x20\*\*\*\*\r\n")%r(DN
+SF:SVersionBindReq,105,"\r\n\*\*\*\*\x20GRID\x20RELAY\x20BEACON\x20\*\*\*\
+SF:*\x20\r\nWareville\x20Power-Grid\x20Relay\x20Frequency\x2040311\r\n\r\n
+SF:You\x20have\x20found\x20the\x20grid\x20relay\x20broadcast!\r\nThe\x20co
+SF:ntrol\x20channel\x20is\x20locked\x20down\.\r\n\r\nTo\x20open\x20the\x20
+SF:control\x20channel\x20\(port\x201225\),\r\nknock\x20in\x20order:\x2024,
+SF:\x2012,\x202026\r\n\r\n\*\*\*\*\x20END\x20TRANSMISSION\x20\*\*\*\*\r\n"
+SF:)%r(NBTStat,105,"\r\n\*\*\*\*\x20GRID\x20RELAY\x20BEACON\x20\*\*\*\*\x2
+SF:0\r\nWareville\x20Power-Grid\x20Relay\x20Frequency\x2040311\r\n\r\nYou\
+SF:x20have\x20found\x20the\x20grid\x20relay\x20broadcast!\r\nThe\x20contro
+SF:l\x20channel\x20is\x20locked\x20down\.\r\n\r\nTo\x20open\x20the\x20cont
+SF:rol\x20channel\x20\(port\x201225\),\r\nknock\x20in\x20order:\x2024,\x20
+SF:12,\x202026\r\n\r\n\*\*\*\*\x20END\x20TRANSMISSION\x20\*\*\*\*\r\n")%r(
+SF:Help,105,"\r\n\*\*\*\*\x20GRID\x20RELAY\x20BEACON\x20\*\*\*\*\x20\r\nWa
+SF:reville\x20Power-Grid\x20Relay\x20Frequency\x2040311\r\n\r\nYou\x20have
+SF:\x20found\x20the\x20grid\x20relay\x20broadcast!\r\nThe\x20control\x20ch
+SF:annel\x20is\x20locked\x20down\.\r\n\r\nTo\x20open\x20the\x20control\x20
+SF:channel\x20\(port\x201225\),\r\nknock\x20in\x20order:\x2024,\x2012,\x20
+SF:2026\r\n\r\n\*\*\*\*\x20END\x20TRANSMISSION\x20\*\*\*\*\r\n");
+
+Read data files from: /usr/share/nmap
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Mon Dec 21 18:21:53 2026 -- 1 IP address (1 host up) scanned in 105.50 seconds

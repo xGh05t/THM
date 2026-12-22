@@ -1,0 +1,13 @@
++--------------------------------------------------+
+|    *** TECHO'S RELAY UNLOCKED - ACCESS OK ***    |
+|                                                  |
+|   You found the way in.                          |
+|   Techo did not expect anyone left               |
+|   in town to come knocking.                      |
+|                                                  |
+|   Here is your proof of access:                  |
+|   FLAG: THM{f0und_th3_w4y_1n}                    |
+|                                                  |
+|   Next stop: take back the grid.                 |
+|         -- keep going, McSkidy                   |
++--------------------------------------------------+

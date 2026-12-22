@@ -1,0 +1,187 @@
+# Nmap 7.991 scan initiated Mon Dec 21 18:08:55 2026 as: /usr/lib/nmap/nmap --privileged -vvv -p 22,80,3000,1225,8080 -4 -sV -sC -oN joint.nmap 10.66.177.248
+Nmap scan report for 10.66.177.248
+Host is up, received reset ttl 62 (0.030s latency).
+Scanned at 2026-12-21 18:08:58 EST for 104s
+
+PORT     STATE SERVICE       REASON         VERSION
+22/tcp   open  ssh           syn-ack ttl 62 OpenSSH 9.6p1 Ubuntu 3ubuntu13.18 (Ubuntu Linux; protocol 2.0)
+| ssh-hostkey: 
+|   256 bd:87:3b:42:f2:5b:78:cb:51:3f:46:a4:04:82:9d:bf (ECDSA)
+| ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBK6tVGSAFZuEmuagMDFnJOBCrHiLeRuytjZcSNUQnvgfKvhOVu2W3U+Q5d+Wggl1U8EDG1CtH8bnTTaWuFYph0E=
+|   256 ba:1d:50:9f:c4:ec:f9:22:05:af:d3:05:9a:4f:58:31 (ED25519)
+|_ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIBgHulInTxFVA61uT3ZihtVPEEImjucU9XqlexrDqcE1
+80/tcp   open  http          syn-ack ttl 62 nginx 1.24.0 (Ubuntu)
+| http-methods: 
+|_  Supported Methods: GET HEAD
+|_http-title: Wareville Power Grid \xE2\x80\x94 Operations Dashboard
+|_http-server-header: nginx/1.24.0 (Ubuntu)
+1225/tcp open  slinkysearch? syn-ack ttl 62
+| fingerprint-strings: 
+|   NULL: 
+|     +--------------------------------------------------+
+|     TECHO'S RELAY UNLOCKED - ACCESS OK *** |
+|     found the way in. |
+|     Techo did not expect anyone left |
+|     town to come knocking. |
+|     Here is your proof of access: |
+|     FLAG: THM{f0und_th3_w4y_1n} |
+|     Next stop: take back the grid. |
+|     keep going, McSkidy |
+|_    +--------------------------------------------------+
+3000/tcp open  ppp?          syn-ack ttl 62
+| fingerprint-strings: 
+|   NULL: 
+|     +--------------------------------------------------+
+|     Techo-Relay v3.1 |
+|     +--------------------------------------------------+
+|     Crew-only comms daemon. If you are reading |
+|     this, you are either one of us or you are |
+|     very much not supposed to be here. |
+|     Credentials dumped from comms relay: |
+|     FLAG: THM{b4nd1t_c0mms_l3ak3d} |
+|_    +--------------------------------------------------+
+8080/tcp open  http-proxy    syn-ack ttl 62 GridManager/1.6.1 
+| http-methods: 
+|_  Supported Methods: GET
+|_http-title: GridManager 1.6.1
+|_http-server-header: GridManager/1.6.1 
+|_http-open-proxy: Proxy might be redirecting requests
+| fingerprint-strings: 
+|   GetRequest: 
+|     HTTP/1.0 200 OK
+|     Server: GridManager/1.6.1 
+|     Date: Mon, 21 Dec 2026 23:09:05 GMT
+|     Content-Type: text/html; charset=utf-8
+|     Content-Length: 339
+|     <!DOCTYPE html>
+|     <html>
+|     <head><title>GridManager 1.6.1</title></head>
+|     <body style="background:#1a1a2e;color:#fff;font-family:monospace;text-align:center;padding:60px;">
+|     <h1>&#9889; GridManager 1.6.1</h1>
+|     <p>Wareville Power Grid management console.</p>
+|     <p>Please contact your grid operator to schedule maintenance.</p>
+|     </body>
+|     </html>
+|   HTTPOptions: 
+|     HTTP/1.0 501 Unsupported method ('OPTIONS')
+|     Server: GridManager/1.6.1 
+|     Date: Mon, 21 Dec 2026 23:09:07 GMT
+|     Connection: close
+|     Content-Type: text/html;charset=utf-8
+|     Content-Length: 360
+|     <!DOCTYPE HTML>
+|     <html lang="en">
+|     <head>
+|     <meta charset="utf-8">
+|     <title>Error response</title>
+|     </head>
+|     <body>
+|     <h1>Error response</h1>
+|     <p>Error code: 501</p>
+|     <p>Message: Unsupported method ('OPTIONS').</p>
+|     <p>Error code explanation: 501 - Server does not support this operation.</p>
+|     </body>
+|     </html>
+|   RTSPRequest: 
+|     <!DOCTYPE HTML>
+|     <html lang="en">
+|     <head>
+|     <meta charset="utf-8">
+|     <title>Error response</title>
+|     </head>
+|     <body>
+|     <h1>Error response</h1>
+|     <p>Error code: 400</p>
+|     <p>Message: Bad request version ('RTSP/1.0').</p>
+|     <p>Error code explanation: 400 - Bad request syntax or unsupported method.</p>
+|     </body>
+|_    </html>
+3 services unrecognized despite returning data. If you know the service/version, please submit the following fingerprints at https://nmap.org/cgi-bin/submit.cgi?new-service :
+==============NEXT SERVICE FINGERPRINT (SUBMIT INDIVIDUALLY)==============
+SF-Port1225-TCP:V=7.991%I=7%D=12/21%Time=6B29B18A%P=x86_64-pc-linux-gnu%r(
+SF:NULL,2B1,"\+--------------------------------------------------\+\n\|\x2
+SF:0\x20\x20\x20\*\*\*\x20TECHO'S\x20RELAY\x20UNLOCKED\x20-\x20ACCESS\x20O
+SF:K\x20\*\*\*\x20\x20\x20\x20\|\n\|\x20\x20\x20\x20\x20\x20\x20\x20\x20\x
+SF:20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\
+SF:x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20
+SF:\x20\x20\x20\x20\x20\|\n\|\x20\x20\x20You\x20found\x20the\x20way\x20in\
+SF:.\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x
+SF:20\x20\x20\x20\x20\x20\x20\x20\x20\|\n\|\x20\x20\x20Techo\x20did\x20not
+SF:\x20expect\x20anyone\x20left\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x2
+SF:0\x20\x20\x20\x20\|\n\|\x20\x20\x20in\x20town\x20to\x20come\x20knocking
+SF:\.\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\
+SF:x20\x20\x20\x20\x20\|\n\|\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x
+SF:20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\
+SF:x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20
+SF:\x20\x20\x20\|\n\|\x20\x20\x20Here\x20is\x20your\x20proof\x20of\x20acce
+SF:ss:\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20
+SF:\x20\|\n\|\x20\x20\x20FLAG:\x20THM{f0und_th3_w4y_1n}\x20\x20\x20\x20\x2
+SF:0\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\|\n\|\x20
+SF:\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x2
+SF:0\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x
+SF:20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\|\n\|\x20\x20\x2
+SF:0Next\x20stop:\x20take\x20back\x20the\x20grid\.\x20\x20\x20\x20\x20\x20
+SF:\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\|\n\|\x20\x20\x20\x20\x20\
+SF:x20\x20\x20\x20--\x20keep\x20going,\x20McSkidy\x20\x20\x20\x20\x20\x20\
+SF:x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\|\n\+--------------
+SF:------------------------------------\+\n");
+==============NEXT SERVICE FINGERPRINT (SUBMIT INDIVIDUALLY)==============
+SF-Port3000-TCP:V=7.991%I=7%D=12/21%Time=6B29B18A%P=x86_64-pc-linux-gnu%r(
+SF:NULL,247,"\+--------------------------------------------------\+\n\|\x2
+SF:0\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20Techo-
+SF:Relay\x20v3\.1\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\
+SF:x20\x20\x20\|\n\+--------------------------------------------------\+\n
+SF:\|\x20\x20Crew-only\x20comms\x20daemon\.\x20\x20If\x20you\x20are\x20rea
+SF:ding\x20\x20\x20\x20\x20\|\n\|\x20\x20this,\x20you\x20are\x20either\x20
+SF:one\x20of\x20us\x20or\x20you\x20are\x20\x20\x20\x20\x20\x20\x20\|\n\|\x
+SF:20\x20very\x20much\x20not\x20supposed\x20to\x20be\x20here\.\x20\x20\x20
+SF:\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\|\n\|\x20\x20\x20\x20\x20\
+SF:x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20
+SF:\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x2
+SF:0\x20\x20\x20\x20\x20\x20\x20\x20\x20\|\n\|\x20\x20Credentials\x20dumpe
+SF:d\x20from\x20comms\x20relay:\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x2
+SF:0\x20\|\n\|\x20\x20FLAG:\x20THM{b4nd1t_c0mms_l3ak3d}\x20\x20\x20\x20\x2
+SF:0\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\|\n\|\x20\x20\x20
+SF:\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x2
+SF:0\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x
+SF:20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\|\n\+-------------------
+SF:-------------------------------\+\n");
+==============NEXT SERVICE FINGERPRINT (SUBMIT INDIVIDUALLY)==============
+SF-Port8080-TCP:V=7.991%I=7%D=12/21%Time=6B29B191%P=x86_64-pc-linux-gnu%r(
+SF:GetRequest,1E4,"HTTP/1\.0\x20200\x20OK\r\nServer:\x20GridManager/1\.6\.
+SF:1\x20\r\nDate:\x20Mon,\x2021\x20Dec\x202026\x2023:09:05\x20GMT\r\nConte
+SF:nt-Type:\x20text/html;\x20charset=utf-8\r\nContent-Length:\x20339\r\n\r
+SF:\n<!DOCTYPE\x20html>\n<html>\n<head><title>GridManager\x201\.6\.1</titl
+SF:e></head>\n<body\x20style=\"background:#1a1a2e;color:#fff;font-family:m
+SF:onospace;text-align:center;padding:60px;\">\n\x20\x20<h1>&#9889;\x20Gri
+SF:dManager\x201\.6\.1</h1>\n\x20\x20<p>Wareville\x20Power\x20Grid\x20mana
+SF:gement\x20console\.</p>\n\x20\x20<p>Please\x20contact\x20your\x20grid\x
+SF:20operator\x20to\x20schedule\x20maintenance\.</p>\n</body>\n</html>\n")
+SF:%r(HTTPOptions,227,"HTTP/1\.0\x20501\x20Unsupported\x20method\x20\('OPT
+SF:IONS'\)\r\nServer:\x20GridManager/1\.6\.1\x20\r\nDate:\x20Mon,\x2021\x2
+SF:0Dec\x202026\x2023:09:07\x20GMT\r\nConnection:\x20close\r\nContent-Type
+SF::\x20text/html;charset=utf-8\r\nContent-Length:\x20360\r\n\r\n<!DOCTYPE
+SF:\x20HTML>\n<html\x20lang=\"en\">\n\x20\x20\x20\x20<head>\n\x20\x20\x20\
+SF:x20\x20\x20\x20\x20<meta\x20charset=\"utf-8\">\n\x20\x20\x20\x20\x20\x2
+SF:0\x20\x20<title>Error\x20response</title>\n\x20\x20\x20\x20</head>\n\x2
+SF:0\x20\x20\x20<body>\n\x20\x20\x20\x20\x20\x20\x20\x20<h1>Error\x20respo
+SF:nse</h1>\n\x20\x20\x20\x20\x20\x20\x20\x20<p>Error\x20code:\x20501</p>\
+SF:n\x20\x20\x20\x20\x20\x20\x20\x20<p>Message:\x20Unsupported\x20method\x
+SF:20\('OPTIONS'\)\.</p>\n\x20\x20\x20\x20\x20\x20\x20\x20<p>Error\x20code
+SF:\x20explanation:\x20501\x20-\x20Server\x20does\x20not\x20support\x20thi
+SF:s\x20operation\.</p>\n\x20\x20\x20\x20</body>\n</html>\n")%r(RTSPReques
+SF:t,16C,"<!DOCTYPE\x20HTML>\n<html\x20lang=\"en\">\n\x20\x20\x20\x20<head
+SF:>\n\x20\x20\x20\x20\x20\x20\x20\x20<meta\x20charset=\"utf-8\">\n\x20\x2
+SF:0\x20\x20\x20\x20\x20\x20<title>Error\x20response</title>\n\x20\x20\x20
+SF:\x20</head>\n\x20\x20\x20\x20<body>\n\x20\x20\x20\x20\x20\x20\x20\x20<h
+SF:1>Error\x20response</h1>\n\x20\x20\x20\x20\x20\x20\x20\x20<p>Error\x20c
+SF:ode:\x20400</p>\n\x20\x20\x20\x20\x20\x20\x20\x20<p>Message:\x20Bad\x20
+SF:request\x20version\x20\('RTSP/1\.0'\)\.</p>\n\x20\x20\x20\x20\x20\x20\x
+SF:20\x20<p>Error\x20code\x20explanation:\x20400\x20-\x20Bad\x20request\x2
+SF:0syntax\x20or\x20unsupported\x20method\.</p>\n\x20\x20\x20\x20</body>\n
+SF:</html>\n");
+Service Info: OS: Linux; CPE: cpe:/o:linux:linux_kernel
+
+Read data files from: /usr/share/nmap
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Mon Dec 21 18:10:42 2026 -- 1 IP address (1 host up) scanned in 107.49 seconds
