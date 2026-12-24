@@ -1,0 +1,2 @@
+Ops role for PowerPlant systems: PowerPlantOpsRole
+Assume it if you actually need to touch the controls.
