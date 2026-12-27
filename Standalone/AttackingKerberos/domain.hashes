@@ -1,0 +1,59 @@
+Impacket v0.14.0.dev0 - Copyright Fortra, LLC and its affiliated companies 
+
+[*] Dumping Domain Credentials (domain\uid:rid:lmhash:nthash)
+[*] Using the DRSUAPI method to get NTDS.DIT secrets
+Administrator:500:aad3b435b51404eeaad3b435b51404ee:2777b7fec870e04dda00cd7260f7bee6:::
+Guest:501:aad3b435b51404eeaad3b435b51404ee:31d6cfe0d16ae931b73c59d7e0c089c0:::
+krbtgt:502:aad3b435b51404eeaad3b435b51404ee:72cd714611b64cd4d5550cd2759db3f6:::
+CONTROLLER.local\Machine1:1103:aad3b435b51404eeaad3b435b51404ee:64f12cddaa88057e06a81b54e73b949b:::
+CONTROLLER.local\Machine2:1104:aad3b435b51404eeaad3b435b51404ee:c39f2beb3d2ec06a62cb887fb391dee0:::
+CONTROLLER.local\Admin1:1105:aad3b435b51404eeaad3b435b51404ee:3e920318c828abe5f652109e4ff0866d:::
+CONTROLLER.local\Admin2:1106:aad3b435b51404eeaad3b435b51404ee:46315f382d8f389408872bfd27dcdfd4:::
+CONTROLLER.local\User1:1107:aad3b435b51404eeaad3b435b51404ee:c51cd9f296abd85e2bed88b9020f7578:::
+CONTROLLER.local\User2:1108:aad3b435b51404eeaad3b435b51404ee:feaf56e4d5024ce0d0880d9ad06474d7:::
+CONTROLLER.local\SQLService:1109:aad3b435b51404eeaad3b435b51404ee:cd40c9ed96265531b21fc5b1dafcfb0a:::
+CONTROLLER.local\User3:1110:aad3b435b51404eeaad3b435b51404ee:c4b0e1b10c7ce2c4723b4e2407ef81a2:::
+CONTROLLER.local\HTTPService:1111:aad3b435b51404eeaad3b435b51404ee:acbfc03df96e93cf7294a01a6abbda33:::
+sshd:1112:aad3b435b51404eeaad3b435b51404ee:7af410bbd6d0076321f3511e712453a5:::
+CONTROLLER-1$:1000:aad3b435b51404eeaad3b435b51404ee:a46625c13bd4ca39305ede32740f56c1:::
+[*] Kerberos keys grabbed
+Administrator:aes256-cts-hmac-sha1-96:42b3c13c8c0fef3175eb2b5926f805f919123efd001a9c5a16ee9a86101e32b4
+Administrator:aes128-cts-hmac-sha1-96:d01d6ccf97a2ee214ec7185173a3b659
+Administrator:des-cbc-md5:918abaf7dcb02ce6
+krbtgt:aes256-cts-hmac-sha1-96:dfb518984a8965ca7504d6d5fb1cbab56d444c58ddff6c193b64fe6b6acf1033
+krbtgt:aes128-cts-hmac-sha1-96:88cc87377b02a885b84fe7050f336d9b
+krbtgt:des-cbc-md5:79bf07137a8a6b8f
+CONTROLLER.local\Machine1:aes256-cts-hmac-sha1-96:63f8cf507d238bc84a2c0486dae6298d8823ae1565beb040393afc704c53acf3
+CONTROLLER.local\Machine1:aes128-cts-hmac-sha1-96:7db83a942d11c7441513c5c1f712319b
+CONTROLLER.local\Machine1:des-cbc-md5:2fc24a6bcd0492b3
+CONTROLLER.local\Machine2:aes256-cts-hmac-sha1-96:e28a96aebe9cf6d0eb68934a47497d8d4801a44d329c2bb9d6afde2f359d9b8f
+CONTROLLER.local\Machine2:aes128-cts-hmac-sha1-96:e38f95a64b942298c68b1c3020b2cb43
+CONTROLLER.local\Machine2:des-cbc-md5:b0ad5ea2f8497ce6
+CONTROLLER.local\Admin1:aes256-cts-hmac-sha1-96:286fcb77220e94c71c3c2489d5213a0d592b38f1e733cf965e68a90a51c15063
+CONTROLLER.local\Admin1:aes128-cts-hmac-sha1-96:c640314b0f0b9bfd59389444465a787f
+CONTROLLER.local\Admin1:des-cbc-md5:6b5b4c5d7c027c23
+CONTROLLER.local\Admin2:aes256-cts-hmac-sha1-96:0b7a9a3effbe8367a8b5bd018db77135725035ffd930d3844ff9912e822c9919
+CONTROLLER.local\Admin2:aes128-cts-hmac-sha1-96:c8305db59d99030b426905e05a2b30d4
+CONTROLLER.local\Admin2:des-cbc-md5:1a5415978f1cbc70
+CONTROLLER.local\User1:aes256-cts-hmac-sha1-96:5e7e575c5d7e6f29c837441b6ba4b7be726247bdb747604300a8bf342f41dde7
+CONTROLLER.local\User1:aes128-cts-hmac-sha1-96:6b679b8c103c18088f2fa383b8aa504c
+CONTROLLER.local\User1:des-cbc-md5:62ec3491e3d69d9b
+CONTROLLER.local\User2:aes256-cts-hmac-sha1-96:32598af70ce5762b6ac1556b1c9e090dc7508868d88e2bb0d74bace04463633c
+CONTROLLER.local\User2:aes128-cts-hmac-sha1-96:bd07bd9579845e113328cbc96c9d9c79
+CONTROLLER.local\User2:des-cbc-md5:fdfe791ac20b1ae3
+CONTROLLER.local\SQLService:aes256-cts-hmac-sha1-96:a3a6dbd4d6fa895b600c28bfdaf6b52d59d46a6eb1f455bc08a19b7e8cdab76d
+CONTROLLER.local\SQLService:aes128-cts-hmac-sha1-96:629b46af543142f77cabcf14afb1caea
+CONTROLLER.local\SQLService:des-cbc-md5:5d5dae0dc10e7aec
+CONTROLLER.local\User3:aes256-cts-hmac-sha1-96:907c04ba47fce44bf489fca84d5814df085af7e7975ae6e4d76fa9e365a2c4eb
+CONTROLLER.local\User3:aes128-cts-hmac-sha1-96:ad4a49ebf8c9597b4d472bfff1eee1be
+CONTROLLER.local\User3:des-cbc-md5:4c62e6586b2fab0e
+CONTROLLER.local\HTTPService:aes256-cts-hmac-sha1-96:d8c5fe025d2c3373aeb7a6433c94e6a099216119ac300954b7cbc86320b34b87
+CONTROLLER.local\HTTPService:aes128-cts-hmac-sha1-96:d3fab7d56e6bfdad0a198bd67d54881b
+CONTROLLER.local\HTTPService:des-cbc-md5:64ce51b6bcb6f761
+sshd:aes256-cts-hmac-sha1-96:c9293f7a5e47171b0bf366b60fdf09707f3e3fdc713dbb9ccdb053c9bba4ac0f
+sshd:aes128-cts-hmac-sha1-96:1443769e6bef2aeb187420a2cf582ad4
+sshd:des-cbc-md5:b058e9efdfb09201
+CONTROLLER-1$:aes256-cts-hmac-sha1-96:e840ce25774515facad829d921143809b4fb5ef8fd1c90017cf6cacd1c61285a
+CONTROLLER-1$:aes128-cts-hmac-sha1-96:c111325a15bae296f1de6d2634e83487
+CONTROLLER-1$:des-cbc-md5:156d9bd607a2ceab
+[*] Cleaning up... 

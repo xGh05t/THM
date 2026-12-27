@@ -1,0 +1,97 @@
+# Nmap 7.99 scan initiated Sun Jun 14 22:19:03 2026 as: /usr/lib/nmap/nmap --privileged -vvv -p 53,80,88,135,139,389,445,464,593,3268,3389,5985,9389,47001,49665,49675,49668,49670,49664,49666,49678,49669,49703,49689 -4 -n -Pn -sV -sC -oN zerologon.nmap 10.66.180.76
+Nmap scan report for 10.66.180.76
+Host is up, received user-set (0.032s latency).
+Scanned at 2026-06-14 22:19:04 EDT for 70s
+
+PORT      STATE SERVICE       REASON          VERSION
+53/tcp    open  domain        syn-ack ttl 126 Simple DNS Plus
+80/tcp    open  http          syn-ack ttl 126 Microsoft IIS httpd 10.0
+|_http-server-header: Microsoft-IIS/10.0
+|_http-title: Site doesn't have a title (text/html).
+| http-methods: 
+|   Supported Methods: OPTIONS TRACE GET HEAD POST
+|_  Potentially risky methods: TRACE
+88/tcp    open  kerberos-sec  syn-ack ttl 126 Microsoft Windows Kerberos (server time: 2026-06-15 02:19:10Z)
+135/tcp   open  msrpc         syn-ack ttl 126 Microsoft Windows RPC
+139/tcp   open  netbios-ssn   syn-ack ttl 126 Microsoft Windows netbios-ssn
+389/tcp   open  ldap          syn-ack ttl 126 Microsoft Windows Active Directory LDAP (Domain: hololive.local, Site: Default-First-Site-Name)
+445/tcp   open  microsoft-ds? syn-ack ttl 126
+464/tcp   open  kpasswd5?     syn-ack ttl 126
+593/tcp   open  ncacn_http    syn-ack ttl 126 Microsoft Windows RPC over HTTP 1.0
+3268/tcp  open  ldap          syn-ack ttl 126 Microsoft Windows Active Directory LDAP (Domain: hololive.local, Site: Default-First-Site-Name)
+3389/tcp  open  ms-wbt-server syn-ack ttl 126 Microsoft Terminal Services
+|_ssl-date: 2026-06-15T02:20:13+00:00; -1s from scanner time.
+| ssl-cert: Subject: commonName=DC01.hololive.local
+| Issuer: commonName=DC01.hololive.local
+| Public Key type: rsa
+| Public Key bits: 2048
+| Signature Algorithm: sha256WithRSAEncryption
+| Not valid before: 2026-06-14T02:13:57
+| Not valid after:  2026-12-14T02:13:57
+| MD5:     1bf8 88a2 7055 da9a 42a0 5cbb 710a fc22
+| SHA-1:   9730 7706 3195 73a9 4f95 3a47 8418 40fd 3b15 4dcf
+| SHA-256: 9bc3 f37f 4bed 95dd 235d cabc 97a9 b17b a3d1 ccbb 6111 0cdc 6b73 73d8 fc8a 9ac7
+| -----BEGIN CERTIFICATE-----
+| MIIC6jCCAdKgAwIBAgIQYll3gbQy2J9EAQdAfI7s8TANBgkqhkiG9w0BAQsFADAe
+| MRwwGgYDVQQDExNEQzAxLmhvbG9saXZlLmxvY2FsMB4XDTI2MDYxNDAyMTM1N1oX
+| DTI2MTIxNDAyMTM1N1owHjEcMBoGA1UEAxMTREMwMS5ob2xvbGl2ZS5sb2NhbDCC
+| ASIwDQYJKoZIhvcNAQEBBQADggEPADCCAQoCggEBALVkagcwOAwD3no0eNCvYswZ
+| EHilqBZ1UcaCf72lwTBVU7m651iYbpnCxNGlknGsW6VvkNehVA5ZncicpB9RWrkK
+| xmOpJtrvBkjyWPmYvGXBZDbuhpodwEbKUhC9oKEY8udh7OoppAaHP+oyNNydLDSo
+| hy9+jkgl4SwwTr1ibmfx3LwxUuIJpL+0ubOQpGBfHLhpuhX7HbGsAsD82GoHk7Q4
+| 4QD0vfBGP7g608gm3SJ5d4pX2/I1NfCOy6JRGilhASU2jZ2NJqavwtw24flVCMa5
+| e2Ta5l0oWe+xpjUKAmVHBl9x5RzHbFJWUmNAc9niNn12TSKATu/Bn10hxV05GqUC
+| AwEAAaMkMCIwEwYDVR0lBAwwCgYIKwYBBQUHAwEwCwYDVR0PBAQDAgQwMA0GCSqG
+| SIb3DQEBCwUAA4IBAQCeUdMN1kwT9/l7Tka6VgWdM2qP9H6FNePU3hpvQF5nW7jb
+| twhJH/YhmSl92MDDoOCJ4j+69oiltV+NAYG7+yF6XSTUipHEMuXV1IX3UNtmL6sc
+| Jf/rE8QokqiCu/lSL0Rz/F2bjFapnX1V7fUzeohPww8Yces8VWqkqN9VojuOhHES
+| 6Z196/Gs2F5nWsEGuAMVWnBYwDHNg9T6JEgTP2vl8T3qaW5mWwDg6Lbyv+m+4XDw
+| fACxO+PTd3lUMYYBbzU02ZgleLZ2lCm5Iu7EBw0FfbdNQU/ZhqQoOajWe33DzCTr
+| ZycXwU0uYkjHqhx5CQDiOFohGsljTXDfL+Iz7KCo
+|_-----END CERTIFICATE-----
+| rdp-ntlm-info: 
+|   Target_Name: HOLOLIVE
+|   NetBIOS_Domain_Name: HOLOLIVE
+|   NetBIOS_Computer_Name: DC01
+|   DNS_Domain_Name: hololive.local
+|   DNS_Computer_Name: DC01.hololive.local
+|   Product_Version: 10.0.17763
+|_  System_Time: 2026-06-15T02:20:05+00:00
+5985/tcp  open  http          syn-ack ttl 126 Microsoft HTTPAPI httpd 2.0 (SSDP/UPnP)
+|_http-server-header: Microsoft-HTTPAPI/2.0
+|_http-title: Not Found
+9389/tcp  open  mc-nmf        syn-ack ttl 126 .NET Message Framing
+47001/tcp open  http          syn-ack ttl 126 Microsoft HTTPAPI httpd 2.0 (SSDP/UPnP)
+|_http-server-header: Microsoft-HTTPAPI/2.0
+|_http-title: Not Found
+49664/tcp open  msrpc         syn-ack ttl 126 Microsoft Windows RPC
+49665/tcp open  msrpc         syn-ack ttl 126 Microsoft Windows RPC
+49666/tcp open  msrpc         syn-ack ttl 126 Microsoft Windows RPC
+49668/tcp open  msrpc         syn-ack ttl 126 Microsoft Windows RPC
+49669/tcp open  msrpc         syn-ack ttl 126 Microsoft Windows RPC
+49670/tcp open  ncacn_http    syn-ack ttl 126 Microsoft Windows RPC over HTTP 1.0
+49675/tcp open  msrpc         syn-ack ttl 126 Microsoft Windows RPC
+49678/tcp open  msrpc         syn-ack ttl 126 Microsoft Windows RPC
+49689/tcp open  msrpc         syn-ack ttl 126 Microsoft Windows RPC
+49703/tcp open  msrpc         syn-ack ttl 126 Microsoft Windows RPC
+Service Info: Host: DC01; OS: Windows; CPE: cpe:/o:microsoft:windows
+
+Host script results:
+| smb2-time: 
+|   date: 2026-06-15T02:20:09
+|_  start_date: N/A
+|_clock-skew: mean: -1s, deviation: 0s, median: -1s
+| p2p-conficker: 
+|   Checking for Conficker.C or higher...
+|   Check 1 (port 16354/tcp): CLEAN (Couldn't connect)
+|   Check 2 (port 28087/tcp): CLEAN (Couldn't connect)
+|   Check 3 (port 30146/udp): CLEAN (Timeout)
+|   Check 4 (port 32277/udp): CLEAN (Failed to receive data)
+|_  0/4 checks are positive: Host is CLEAN or ports are blocked
+| smb2-security-mode: 
+|   3.1.1: 
+|_    Message signing enabled and required
+
+Read data files from: /usr/share/nmap
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Sun Jun 14 22:20:14 2026 -- 1 IP address (1 host up) scanned in 71.05 seconds

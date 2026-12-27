@@ -1,0 +1,4 @@
+user3        : Password3        (AS-REP)
+admin2       : P@$$W0rd2        (AS-REP)
+SQLService   : MYPassword123#   (Kerberoast, local admin on DC, Pwn3d)
+HTTPService  : Summer2020       (Kerberoast)

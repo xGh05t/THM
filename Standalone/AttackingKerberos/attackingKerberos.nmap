@@ -1,0 +1,112 @@
+# Nmap 7.99 scan initiated Thu Jun 18 22:02:14 2026 as: /usr/lib/nmap/nmap --privileged -vvv -p 22,53,88,135,139,389,464,445,593,3268,3389,5985,9389,47001,49671,49669,49665,49667,49688,49676,49668,49672,49664,49694,49784 -4 -n -Pn -sV -sC -oN attackingKerberos.nmap 10.67.133.145
+Nmap scan report for 10.67.133.145
+Host is up, received user-set (0.036s latency).
+Scanned at 2026-06-18 22:02:14 EDT for 72s
+
+PORT      STATE SERVICE       REASON          VERSION
+22/tcp    open  ssh           syn-ack ttl 126 OpenSSH for_Windows_7.7 (protocol 2.0)
+| ssh-hostkey: 
+|   2048 68:f2:8b:17:15:7c:90:d7:4e:0f:8e:d1:4c:6a:be:98 (RSA)
+| ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABAQDBYAa9AZBsEOwCK/28ymk+6ZkIdxdK3dfRnFaUZHlSqUgdz5Fjn/wyUeuAChlOvF6yjcGtcqvx62/Cw8ngaubb9B7QYt8XWGy4aFRL/IYX0O7MiEJQ6YIPGYKQSOs2m/F07FrQPLnzytQ3oh0Gkl6zpOEGtcPYa8BtFj6vpdVthaDipnm4TetegdwUAeRpq1m9chBWONPfU0syMn2TuA8jw+sFIkOCE+x+ylOjHeJ63ncdvrvPeUSkwD//qeOg6JdwaDk3jdtuKxphxkczsc2VvU/OeJ8wW7MMQy2nO1JZTCtrWlms8d2+j1V8pR+fhLIuKu+JpwbLqgr5jieB1CIl
+|   256 b0:3a:a7:c3:88:2e:c1:0b:d7:be:1e:43:1c:f7:5b:34 (ECDSA)
+| ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBCGER+LQSfN21aCiK2J5UoJ7elNly98IB2TIQejTa/vdve8vfzhOcZNkdmCRcwcfqvmMM7eScuhnyuV2l34lDoE=
+|   256 03:c0:ee:58:32:ae:6a:cc:8e:1a:7d:8b:20:c8:a2:bb (ED25519)
+|_ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIBkJkzX/eHfebkreDRkbu0WtQB1EnQtRuYvx3rooVnqm
+53/tcp    open  domain        syn-ack ttl 126 (generic dns response: SERVFAIL)
+| fingerprint-strings: 
+|   DNS-SD-TCP: 
+|     _services
+|     _dns-sd
+|     _udp
+|_    local
+88/tcp    open  kerberos-sec  syn-ack ttl 126 Microsoft Windows Kerberos (server time: 2026-06-19 02:02:21Z)
+135/tcp   open  msrpc         syn-ack ttl 126 Microsoft Windows RPC
+139/tcp   open  netbios-ssn   syn-ack ttl 126 Microsoft Windows netbios-ssn
+389/tcp   open  ldap          syn-ack ttl 126 Microsoft Windows Active Directory LDAP (Domain: CONTROLLER.local, Site: Default-First-Site-Name)
+445/tcp   open  microsoft-ds? syn-ack ttl 126
+464/tcp   open  kpasswd5?     syn-ack ttl 126
+593/tcp   open  ncacn_http    syn-ack ttl 126 Microsoft Windows RPC over HTTP 1.0
+3268/tcp  open  ldap          syn-ack ttl 126 Microsoft Windows Active Directory LDAP (Domain: CONTROLLER.local, Site: Default-First-Site-Name)
+3389/tcp  open  ms-wbt-server syn-ack ttl 126 Microsoft Terminal Services
+| rdp-ntlm-info: 
+|   Target_Name: CONTROLLER
+|   NetBIOS_Domain_Name: CONTROLLER
+|   NetBIOS_Computer_Name: CONTROLLER-1
+|   DNS_Domain_Name: CONTROLLER.local
+|   DNS_Computer_Name: CONTROLLER-1.CONTROLLER.local
+|   DNS_Tree_Name: CONTROLLER.local
+|   Product_Version: 10.0.17763
+|_  System_Time: 2026-06-19T02:03:16+00:00
+|_ssl-date: 2026-06-19T02:03:26+00:00; +1s from scanner time.
+| ssl-cert: Subject: commonName=CONTROLLER-1.CONTROLLER.local
+| Issuer: commonName=CONTROLLER-1.CONTROLLER.local
+| Public Key type: rsa
+| Public Key bits: 2048
+| Signature Algorithm: sha256WithRSAEncryption
+| Not valid before: 2026-06-18T01:17:38
+| Not valid after:  2026-12-18T01:17:38
+| MD5:     b4bb d1be d38d 2593 8d9b 714a a851 84d3
+| SHA-1:   93d8 bedd c192 b918 8627 3379 3660 de27 9cbf 69bf
+| SHA-256: 9b5d a3e8 aba8 085a 5417 d492 dd0c a166 712f ac9c afeb 0000 9255 fb9d 8738 5792
+| -----BEGIN CERTIFICATE-----
+| MIIC/jCCAeagAwIBAgIQW5yKf1z8DZ1J0rE+usoInDANBgkqhkiG9w0BAQsFADAo
+| MSYwJAYDVQQDEx1DT05UUk9MTEVSLTEuQ09OVFJPTExFUi5sb2NhbDAeFw0yNjA2
+| MTgwMTE3MzhaFw0yNjEyMTgwMTE3MzhaMCgxJjAkBgNVBAMTHUNPTlRST0xMRVIt
+| MS5DT05UUk9MTEVSLmxvY2FsMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKC
+| AQEAwHEo0Ts+HrLxhJG/Xz6xcytxBJhc6EYbEUQ4Zn7oUmorY9YVOFDud7kN/WAr
+| BByT00Q+uy0xNbvN7HOVp/4Tw32J6qOGu4VAxHt8EK2Xxj9eZgCTnczJYViCDIZk
+| 2AUHD/YY/PkQgae87BD1w9YID5ZQIJKHBG2790tNYgkUOW3W6cVPLYihPibfmAeu
+| FZKsyeUaMBl07Gb0uhDvbRFBq+r+sw/qGMh4yC7pP4kLGNBLaBM18vpoFPL7TZjE
+| oStNS8Z13k/1eHDDahSzOIaY9s3j2JI8nwVs2m+iAvwnZFXHbb6Hiz3MhdHEJ5I4
+| hACUgUzszpIsesDg07YUphvrqQIDAQABoyQwIjATBgNVHSUEDDAKBggrBgEFBQcD
+| ATALBgNVHQ8EBAMCBDAwDQYJKoZIhvcNAQELBQADggEBAJaN0P/Lxo/oYFfgx3RF
+| jKTmZirvzca3qgDJ4zxwX3v2cpFf5sPPhfd8qD6EpnWCbum3xwUaJPUxO6tH4wF9
+| AO3kA0w9Fexx2G66fbs2IjK+/Vr4zSPyI06MOWnAz+Oaw+1WF8aSjKVWbHET5omt
+| Gor7DIwcEg7A/eEinnBqZea9aEvNgIbtWWsfcfGEK0HTP80svPhjC81cuz78nPQ5
+| gYmolSWnpURxSlPe2r5kNzXjVszfU3NX/RyqaNFsUgHv8RsbkkagQf3ZdPZu6xWU
+| G0qDSjIYWdlocbVdXpVqvyFerVOWPm3iF6o1R8FWMsj2nrM4FimBDP/v+3WRTxda
+| npk=
+|_-----END CERTIFICATE-----
+5985/tcp  open  http          syn-ack ttl 126 Microsoft HTTPAPI httpd 2.0 (SSDP/UPnP)
+|_http-server-header: Microsoft-HTTPAPI/2.0
+|_http-title: Not Found
+9389/tcp  open  mc-nmf        syn-ack ttl 126 .NET Message Framing
+47001/tcp open  http          syn-ack ttl 126 Microsoft HTTPAPI httpd 2.0 (SSDP/UPnP)
+|_http-title: Not Found
+|_http-server-header: Microsoft-HTTPAPI/2.0
+49664/tcp open  msrpc         syn-ack ttl 126 Microsoft Windows RPC
+49665/tcp open  msrpc         syn-ack ttl 126 Microsoft Windows RPC
+49667/tcp open  msrpc         syn-ack ttl 126 Microsoft Windows RPC
+49668/tcp open  ncacn_http    syn-ack ttl 126 Microsoft Windows RPC over HTTP 1.0
+49669/tcp open  msrpc         syn-ack ttl 126 Microsoft Windows RPC
+49671/tcp open  msrpc         syn-ack ttl 126 Microsoft Windows RPC
+49672/tcp open  msrpc         syn-ack ttl 126 Microsoft Windows RPC
+49676/tcp open  msrpc         syn-ack ttl 126 Microsoft Windows RPC
+49688/tcp open  msrpc         syn-ack ttl 126 Microsoft Windows RPC
+49694/tcp open  msrpc         syn-ack ttl 126 Microsoft Windows RPC
+49784/tcp open  msrpc         syn-ack ttl 126 Microsoft Windows RPC
+1 service unrecognized despite returning data. If you know the service/version, please submit the following fingerprint at https://nmap.org/cgi-bin/submit.cgi?new-service :
+SF-Port53-TCP:V=7.99%I=7%D=6/18%Time=6A34A33C%P=x86_64-pc-linux-gnu%r(DNS-
+SF:SD-TCP,30,"\0\.\0\0\x80\x82\0\x01\0\0\0\0\0\0\t_services\x07_dns-sd\x04
+SF:_udp\x05local\0\0\x0c\0\x01");
+Service Info: Host: CONTROLLER-1; OS: Windows; CPE: cpe:/o:microsoft:windows
+
+Host script results:
+| smb2-time: 
+|   date: 2026-06-19T02:03:17
+|_  start_date: N/A
+| smb2-security-mode: 
+|   3.1.1: 
+|_    Message signing enabled and required
+|_clock-skew: mean: 0s, deviation: 0s, median: 0s
+| p2p-conficker: 
+|   Checking for Conficker.C or higher...
+|   Check 1 (port 38018/tcp): CLEAN (Couldn't connect)
+|   Check 2 (port 8961/tcp): CLEAN (Couldn't connect)
+|   Check 3 (port 15154/udp): CLEAN (Timeout)
+|   Check 4 (port 53021/udp): CLEAN (Timeout)
+|_  0/4 checks are positive: Host is CLEAN or ports are blocked
+
+Read data files from: /usr/share/nmap
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Thu Jun 18 22:03:26 2026 -- 1 IP address (1 host up) scanned in 71.86 seconds

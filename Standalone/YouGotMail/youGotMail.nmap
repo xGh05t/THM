@@ -1,0 +1,92 @@
+# Nmap 7.991 scan initiated Thu Dec  3 20:20:52 2026 as: /usr/lib/nmap/nmap --privileged -vvv -p 25,110,143,135,139,445,587,3389,5985,47001,49669,49665,49664,49666,49667,49668,49671,49674 -4 -sC -sV -oN youGotMail.nmap 10.64.152.138
+Nmap scan report for 10.64.152.138
+Host is up, received timestamp-reply ttl 126 (0.024s latency).
+Scanned at 2026-12-03 20:20:55 EST for 63s
+
+PORT      STATE SERVICE       REASON          VERSION
+25/tcp    open  smtp          syn-ack ttl 126 hMailServer smtpd
+| smtp-commands: BRICK-MAIL, SIZE 20480000, AUTH LOGIN, HELP
+|_ 211 DATA HELO EHLO MAIL NOOP QUIT RCPT RSET SAML TURN VRFY
+110/tcp   open  pop3          syn-ack ttl 126 hMailServer pop3d
+|_pop3-capabilities: UIDL USER TOP
+135/tcp   open  msrpc         syn-ack ttl 126 Microsoft Windows RPC
+139/tcp   open  netbios-ssn   syn-ack ttl 126 Microsoft Windows netbios-ssn
+143/tcp   open  imap          syn-ack ttl 126 hMailServer imapd
+|_imap-capabilities: IDLE IMAP4 QUOTA completed CHILDREN OK IMAP4rev1 CAPABILITY ACL NAMESPACE RIGHTS=texkA0001 SORT
+445/tcp   open  microsoft-ds? syn-ack ttl 126
+587/tcp   open  smtp          syn-ack ttl 126 hMailServer smtpd
+| smtp-commands: BRICK-MAIL, SIZE 20480000, AUTH LOGIN, HELP
+|_ 211 DATA HELO EHLO MAIL NOOP QUIT RCPT RSET SAML TURN VRFY
+3389/tcp  open  ms-wbt-server syn-ack ttl 126 Microsoft Terminal Services
+|_ssl-date: 2026-12-04T01:21:56+00:00; -1s from scanner time.
+| ssl-cert: Subject: commonName=BRICK-MAIL
+| Issuer: commonName=BRICK-MAIL
+| Public Key type: rsa
+| Public Key bits: 2048
+| Signature Algorithm: sha256WithRSAEncryption
+| Not valid before: 2026-12-03T01:09:43
+| Not valid after:  2027-06-04T01:09:43
+| MD5:     1a30 d408 8596 b208 a10c 0192 cb32 80bc
+| SHA-1:   002c 8c5e 71a6 2348 211f 0ab3 5a9a c212 cb3b 152c
+| SHA-256: 46e3 8a75 24af 58f0 c42b c8bb a8b9 fb70 a9c3 f318 062f ca2d 86d2 11b8 dccf f6c3
+| -----BEGIN CERTIFICATE-----
+| MIIC2DCCAcCgAwIBAgIQOLjy1ijNebZL0zxC0ctBZjANBgkqhkiG9w0BAQsFADAV
+| MRMwEQYDVQQDEwpCUklDSy1NQUlMMB4XDTI2MTIwMzAxMDk0M1oXDTI3MDYwNDAx
+| MDk0M1owFTETMBEGA1UEAxMKQlJJQ0stTUFJTDCCASIwDQYJKoZIhvcNAQEBBQAD
+| ggEPADCCAQoCggEBANOE1dFaBImC6BZIt8uk5fotvAAE66GxJPCnLN2m5lUXYRRN
+| gFrMctns2MqnR3Pb8TbwlFukvXskFKupbSh1ZuPFBT1OamB42M/xOojsf2u0Z+wq
+| Sn7z+ATJD6dy18rRztftlpcTkmNi61ZxXvO03DK05bsm57fCilkZMnMPMDre/FOz
+| jiVmndyHWHs6fJ1YLPuuf+HEuieu0TSMNAas1G86KNXvmKjc41dIl7skKsmvsLAI
+| BbblDegd8dKMrm527Im0JEpS95iXp22fLOBNgiV+pYpeGUDG8npcWXV9YpJ4IMwB
+| DxxxmmqH927bPvD3FgirsKl6C3jJFZHOPyIXmqkCAwEAAaMkMCIwEwYDVR0lBAww
+| CgYIKwYBBQUHAwEwCwYDVR0PBAQDAgQwMA0GCSqGSIb3DQEBCwUAA4IBAQC2bXfb
+| jSxErnot8YIhz4AvgeLMJiO+5iB9mVdd14Np3bIikBgMMJREPVXhWj3vHXDeHw5x
+| Fg1EZysydFJmRTBqI2Rxpr1mUPCoHKhf9kez+54kKgWIOAJBetza+VyhvwNDT82j
+| WYXPq74OvW1NECbEBl+DaM+1kn+5n+5mM3SlSk6o69N62/Y8h9iOFMaAiehHC4SN
+| e0qSpc2gq5rbTF1mUZUX8UqI8lGWXclQ/Ah2LzNdy5wR/Zrf4K7K6BG1wKvLUbAj
+| 5NeOyY3uFaynbbFelYOOc1D2llVPQ2IXPS5XaZFy8C9VJTnrKtVw6FF6E9lDR+ys
+| i4fHfnjXgwBR3CUf
+|_-----END CERTIFICATE-----
+| rdp-ntlm-info: 
+|   Target_Name: BRICK-MAIL
+|   NetBIOS_Domain_Name: BRICK-MAIL
+|   NetBIOS_Computer_Name: BRICK-MAIL
+|   DNS_Domain_Name: BRICK-MAIL
+|   DNS_Computer_Name: BRICK-MAIL
+|   Product_Version: 10.0.17763
+|_  System_Time: 2026-12-04T01:21:48+00:00
+5985/tcp  open  http          syn-ack ttl 126 Microsoft HTTPAPI httpd 2.0 (SSDP/UPnP)
+|_http-server-header: Microsoft-HTTPAPI/2.0
+|_http-title: Not Found
+47001/tcp open  http          syn-ack ttl 126 Microsoft HTTPAPI httpd 2.0 (SSDP/UPnP)
+|_http-title: Not Found
+|_http-server-header: Microsoft-HTTPAPI/2.0
+49664/tcp open  msrpc         syn-ack ttl 126 Microsoft Windows RPC
+49665/tcp open  msrpc         syn-ack ttl 126 Microsoft Windows RPC
+49666/tcp open  msrpc         syn-ack ttl 126 Microsoft Windows RPC
+49667/tcp open  msrpc         syn-ack ttl 126 Microsoft Windows RPC
+49668/tcp open  msrpc         syn-ack ttl 126 Microsoft Windows RPC
+49669/tcp open  msrpc         syn-ack ttl 126 Microsoft Windows RPC
+49671/tcp open  msrpc         syn-ack ttl 126 Microsoft Windows RPC
+49674/tcp open  msrpc         syn-ack ttl 126 Microsoft Windows RPC
+Service Info: Host: BRICK-MAIL; OS: Windows; CPE: cpe:/o:microsoft:windows
+
+Host script results:
+|_clock-skew: mean: -1s, deviation: 0s, median: -1s
+| smb2-time: 
+|   date: 2026-12-04T01:21:49
+|_  start_date: N/A
+| smb2-security-mode: 
+|   3.1.1: 
+|_    Message signing enabled but not required
+| p2p-conficker: 
+|   Checking for Conficker.C or higher...
+|   Check 1 (port 18945/tcp): CLEAN (Couldn't establish connection (ERROR))
+|   Check 2 (port 56577/tcp): CLEAN (Couldn't establish connection (ERROR))
+|   Check 3 (port 42851/udp): CLEAN (Couldn't receive bytes: TIMEOUT)
+|   Check 4 (port 44682/udp): CLEAN (Couldn't receive bytes: ERROR)
+|_  0/4 checks are positive: Host is CLEAN or ports are blocked
+
+Read data files from: /usr/share/nmap
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Thu Dec  3 20:21:58 2026 -- 1 IP address (1 host up) scanned in 66.18 seconds

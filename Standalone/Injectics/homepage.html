@@ -1,0 +1,206 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <title>Injectics Leaderboard</title>
+    <!-- Bootstrap CSS -->
+    <link href="/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body {
+            background-color: #f8f9fa;
+        }
+        .hero-banner {
+            position: relative;
+            background-image: url('banner.jpg');
+            background-size: cover;
+            background-position: center;
+            padding: 250px 0;
+            color: #fff;
+            text-align: center;
+        }
+        .hero-banner::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.5);
+            background: radial-gradient(circle, rgba(0, 0, 0, 0.5) 0%, rgba(0, 0, 0, 0.7) 60%, rgba(0, 0, 0, 0.9) 100%);
+            pointer-events: none;
+        }
+        .hero-banner h1, .hero-banner p {
+            position: relative;
+            z-index: 1;
+        }
+        .leaderboard {
+            margin-top: 40px;
+            margin-bottom: 40px;
+        }
+        .leaderboard h2 {
+            margin-bottom: 20px;
+        }
+        .table th, .table td {
+            vertical-align: middle;
+        }
+        footer {
+            background-color: #343a40;
+            color: #fff;
+            padding: 40px 0;
+        }
+        footer a {
+            color: #fff;
+        }
+        footer .social-icons a {
+            margin-right: 10px;
+            color: #fff;
+        }
+        footer .social-icons a:hover {
+            color: #d4af37;
+        }
+        footer .footer-links {
+            margin-bottom: 20px;
+        }
+        footer .footer-links a {
+            display: block;
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <a class="navbar-brand" href="#">Injectics</a>
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ml-auto">
+                <li class="nav-item active">
+                    <a class="nav-link" href="#">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#">Events</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#">Athletes</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#">Medals</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#">Contact</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="login.php">Login</a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Banner -->
+    <section class="hero-banner">
+        <div class="container">
+            <h1>Welcome to the Injectics 2024</h1>
+            <p class="lead">Catch all the action and track the performance of your favorite athletes and teams.</p>
+        </div>
+    </section>
+
+    <!-- Leaderboard Table -->
+    <div class="container leaderboard">
+        <h2 class="text-center">Leaderboard</h2>
+		
+		<table class="table table-bordered table-striped">
+            <thead class="thead-dark">
+                <tr>
+                    <th scope="col">Rank</th>
+                    <th scope="col">Country</th>
+                    <th scope="col">Gold</th>
+                    <th scope="col">Silver</th>
+                    <th scope="col">Bronze</th>
+                    <th scope="col">Total</th>
+                </tr>
+            </thead>
+            <tbody><tr>
+                <th scope='row'>1</th>
+                <td>USA</td>
+                <td>22</td>
+                <td>21</td>
+                <td>12345</td>
+                <td>12388</td>
+              </tr><tr>
+                <th scope='row'>2</th>
+                <td>China</td>
+                <td>22</td>
+                <td>21</td>
+                <td>12345</td>
+                <td>12388</td>
+              </tr><tr>
+                <th scope='row'>3</th>
+                <td>Japan</td>
+                <td>22</td>
+                <td>21</td>
+                <td>12345</td>
+                <td>12388</td>
+              </tr><tr>
+                <th scope='row'>4</th>
+                <td>Korea</td>
+                <td>22</td>
+                <td>21</td>
+                <td>12345</td>
+                <td>12388</td>
+              </tr><tr>
+                <th scope='row'>5</th>
+                <td>Spain</td>
+                <td>22</td>
+                <td>21</td>
+                <td>12345</td>
+                <td>12388</td>
+              </tr><tr>
+                <th scope='row'>6</th>
+                <td>UN</td>
+                <td>22</td>
+                <td>21</td>
+                <td>12345</td>
+                <td>12388</td>
+              </tr></tbody></table>		
+		
+		
+    </div>
+
+    <!-- Footer -->
+    <footer class="text-center text-md-left">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 footer-links">
+                    <h5>Quick Links</h5>
+                    <a href="#">Home</a>
+                    <a href="#">Events</a>
+                    <a href="#">Athletes</a>
+                    <a href="#">Medals</a>
+                    <a href="#">Contact</a>
+                </div>
+                <div class="col-md-4 footer-links">
+                    <h5>Resources</h5>
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Support</a>
+                    <a href="#">FAQ</a>
+                </div>
+            </div>
+            <hr>
+            <p>&copy; 2024 Injectics 2024. All Rights Reserved.</p>
+        </div>
+    </footer>
+<!-- Website developed by John Tim - dev@injectics.thm-->
+
+<!-- Mails are stored in mail.log file-->
+    <!-- Bootstrap JS and dependencies -->
+    <script src="/js/slim.min.js"></script>
+    <script src="/js/popper.min.js"></script>
+    <script src="/js/bootstrap.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,28 @@
+# Nmap 7.991 scan initiated Sun Dec 27 11:28:14 2026 as: /usr/lib/nmap/nmap --privileged -vvv -p 22,80 -4 -Pn -n -sV -sC -oN injectics.nmap 10.64.164.16
+Nmap scan report for 10.64.164.16
+Host is up, received user-set (0.031s latency).
+Scanned at 2026-12-27 11:28:15 EST for 8s
+
+PORT   STATE SERVICE REASON         VERSION
+22/tcp open  ssh     syn-ack ttl 62 OpenSSH 8.2p1 Ubuntu 4ubuntu0.11 (Ubuntu Linux; protocol 2.0)
+| ssh-hostkey: 
+|   3072 04:32:ba:a7:9b:1b:00:d8:52:02:f6:3d:56:00:6d:d2 (RSA)
+| ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABgQDFZCe7z+JWTu/+95aRBq72XbcLQoj6gCQ9NyL6U1PbhkchwU0UuTOzQdlH7EqeIMYjKezO20SJCw8cFdbGb3j8Z7XIlh8A8XhBojBrYFYZSchs0WqNjJO542Q7+NNPQ7bdHgb60MdC1EHcANKQMBQ7yxZqUuK3W4ZgrKqkdSIgZdckEqBxb6rehHlauqfMJg+q8temOCOJI3nA/2Dkf6qB4Bz8qWE3eGKW7g0nUPItFtaqZVvNyXMe1fjavNAYW463LdzKiIMN9fM/XB4Tkk3XG1DhWbBVDQIx+YJp2lLDxNUpD0yGl7BnTWGwu9Czi7K0ZQSmytQgIfUxXaRCFBsgo9X6Gv3i9VDrHselhOcblFzpO39F7XVOwBZ+1n8w8B+/ERTFVYx1JYzVYXssvV/D3qGFoNMjA/cgoDzeWFuUoH0PdyHQxiSh2qv9d72x8USyEgsHJITK5qnj85/8EqYBMQyOua8UsRtH+P+eaQohDNmiVRWer8XRrMzTjz8XTb8=
+|   256 ba:77:8e:f1:ab:80:1e:69:76:6b:ba:1a:84:e1:56:b5 (ECDSA)
+| ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBILpcSRVlf72QgwYh1ffmsVJgmiEFw9u04XZQmaLMCoY86bnDmkhJpinqd7loY0WdSDh6Jq2AWMhQ4nPtRD20VM=
+|   256 14:c8:9f:ca:fd:49:20:3f:ba:0e:53:6c:a7:0b:3e:3c (ED25519)
+|_ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAINt129YiLxscdVXa8+Svk1lYnp3CLvV4irQ9COxXDz6p
+80/tcp open  http    syn-ack ttl 62 Apache httpd 2.4.41 ((Ubuntu))
+| http-cookie-flags: 
+|   /: 
+|     PHPSESSID: 
+|_      httponly flag not set
+|_http-server-header: Apache/2.4.41 (Ubuntu)
+| http-methods: 
+|_  Supported Methods: GET HEAD POST OPTIONS
+|_http-title: Injectics Leaderboard
+Service Info: OS: Linux; CPE: cpe:/o:linux:linux_kernel
+
+Read data files from: /usr/share/nmap
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Sun Dec 27 11:28:23 2026 -- 1 IP address (1 host up) scanned in 8.59 seconds
