@@ -1,0 +1,100 @@
+# Nmap 7.99 scan initiated Wed Jun 17 23:39:11 2026 as: /usr/lib/nmap/nmap --privileged -vvv -p 53,80,88,139,135,389,445,464,593,3268,3269,3389,5985,9389,47001,49668,49664,49666,49671,49669,49677,49694,49667,49672,49690,49836 -4 -n -Pn -sV -sC -oN attacktive.nmap 10.67.150.224
+Nmap scan report for 10.67.150.224
+Host is up, received user-set (0.037s latency).
+Scanned at 2026-06-17 23:39:12 EDT for 70s
+
+PORT      STATE SERVICE       REASON          VERSION
+53/tcp    open  domain        syn-ack ttl 126 Simple DNS Plus
+80/tcp    open  http          syn-ack ttl 126 Microsoft IIS httpd 10.0
+|_http-server-header: Microsoft-IIS/10.0
+|_http-title: IIS Windows Server
+| http-methods: 
+|   Supported Methods: OPTIONS TRACE GET HEAD POST
+|_  Potentially risky methods: TRACE
+88/tcp    open  kerberos-sec  syn-ack ttl 126 Microsoft Windows Kerberos (server time: 2026-06-18 03:39:18Z)
+135/tcp   open  msrpc         syn-ack ttl 126 Microsoft Windows RPC
+139/tcp   open  netbios-ssn   syn-ack ttl 126 Microsoft Windows netbios-ssn
+389/tcp   open  ldap          syn-ack ttl 126 Microsoft Windows Active Directory LDAP (Domain: spookysec.local, Site: Default-First-Site-Name)
+445/tcp   open  microsoft-ds? syn-ack ttl 126
+464/tcp   open  kpasswd5?     syn-ack ttl 126
+593/tcp   open  ncacn_http    syn-ack ttl 126 Microsoft Windows RPC over HTTP 1.0
+3268/tcp  open  ldap          syn-ack ttl 126 Microsoft Windows Active Directory LDAP (Domain: spookysec.local, Site: Default-First-Site-Name)
+3269/tcp  open  tcpwrapped    syn-ack ttl 126
+3389/tcp  open  ms-wbt-server syn-ack ttl 126 Microsoft Terminal Services
+| ssl-cert: Subject: commonName=AttacktiveDirectory.spookysec.local
+| Issuer: commonName=AttacktiveDirectory.spookysec.local
+| Public Key type: rsa
+| Public Key bits: 2048
+| Signature Algorithm: sha256WithRSAEncryption
+| Not valid before: 2026-06-17T03:07:59
+| Not valid after:  2026-12-17T03:07:59
+| MD5:     c228 7bfe b466 0f23 c806 5be9 6024 41db
+| SHA-1:   6f21 2989 ff8a f53b 29d9 744a aa73 b52d 6444 3b52
+| SHA-256: acdd 18d8 4ae3 cb64 14a8 a706 c7a3 e72f a757 5be1 8018 c8e3 d7c3 33e8 bd1c 6bad
+| -----BEGIN CERTIFICATE-----
+| MIIDCjCCAfKgAwIBAgIQKV91I+yXoKVG7J/aMz9ZnzANBgkqhkiG9w0BAQsFADAu
+| MSwwKgYDVQQDEyNBdHRhY2t0aXZlRGlyZWN0b3J5LnNwb29reXNlYy5sb2NhbDAe
+| Fw0yNjA2MTcwMzA3NTlaFw0yNjEyMTcwMzA3NTlaMC4xLDAqBgNVBAMTI0F0dGFj
+| a3RpdmVEaXJlY3Rvcnkuc3Bvb2t5c2VjLmxvY2FsMIIBIjANBgkqhkiG9w0BAQEF
+| AAOCAQ8AMIIBCgKCAQEAzpi8V/IdYYWWff8kOp+oZvPN50f71FgF1lmreP3B0fyl
+| PZWuj3mwBwQyaQqdvb+Z+sknnXHyXxl+dlSeh2B0MuwtyGkKxeSbchQMa6ZqqLIc
+| RgC4jv1elZMtmz5JOOeySfJfw8JGY8zU4zRPY1WfoG5kIfo8GbU3d9jymSyGldL2
+| RZ/zBxfUxpDo7JD5Vpa51P9268j7lyDtj2Rmd2qDLcenymC5Eds3fC9uHKf2GDku
+| U7fQxDfd3snLoEUknxrtodpgGYmswqipRZbra3wzkgJbSfIANPJKvA38D4KrT+JN
+| G47vTO+bNOSvYS42E0H+Fsf+ZHAtBitGWw4SqAp0yQIDAQABoyQwIjATBgNVHSUE
+| DDAKBggrBgEFBQcDATALBgNVHQ8EBAMCBDAwDQYJKoZIhvcNAQELBQADggEBAJeR
+| FJul1pG5ozub0dknffcj4n7TRYzMKuVYx34d+wBy+cW1aIW6ATHddpHlu0OujAb3
+| FHJZKwuQp7fizmBWwnHM0VucTEL1oNf8YvLRRGKqvnwIYxY6TQXyVaOh5GR2S8pi
+| 9gloFMg0yErxpDOTyNCfp9lZenxmX7Yiy6n2pCS2oGMwvqNnk7ptd4sQCdi1adsR
+| YKUhpfSqu5C1SVFqC6kpbw3PlOJVrs7YlADrxSs67amxObPEf1bS5qlIkJXdhic3
+| TENixr2Mq1jz/vzIZ6bbq+pRRiBnHedL4Dpm7KQBrJ0oJoBVSpvwVh0rSBaMuf2/
+| lNT0xxY1Uk0dEoRx60I=
+|_-----END CERTIFICATE-----
+|_ssl-date: 2026-06-18T03:40:20+00:00; -1s from scanner time.
+| rdp-ntlm-info: 
+|   Target_Name: THM-AD
+|   NetBIOS_Domain_Name: THM-AD
+|   NetBIOS_Computer_Name: ATTACKTIVEDIREC
+|   DNS_Domain_Name: spookysec.local
+|   DNS_Computer_Name: AttacktiveDirectory.spookysec.local
+|   Product_Version: 10.0.17763
+|_  System_Time: 2026-06-18T03:40:12+00:00
+5985/tcp  open  http          syn-ack ttl 126 Microsoft HTTPAPI httpd 2.0 (SSDP/UPnP)
+|_http-title: Not Found
+|_http-server-header: Microsoft-HTTPAPI/2.0
+9389/tcp  open  mc-nmf        syn-ack ttl 126 .NET Message Framing
+47001/tcp open  http          syn-ack ttl 126 Microsoft HTTPAPI httpd 2.0 (SSDP/UPnP)
+|_http-server-header: Microsoft-HTTPAPI/2.0
+|_http-title: Not Found
+49664/tcp open  msrpc         syn-ack ttl 126 Microsoft Windows RPC
+49666/tcp open  msrpc         syn-ack ttl 126 Microsoft Windows RPC
+49667/tcp open  msrpc         syn-ack ttl 126 Microsoft Windows RPC
+49668/tcp open  ncacn_http    syn-ack ttl 126 Microsoft Windows RPC over HTTP 1.0
+49669/tcp open  msrpc         syn-ack ttl 126 Microsoft Windows RPC
+49671/tcp open  msrpc         syn-ack ttl 126 Microsoft Windows RPC
+49672/tcp open  msrpc         syn-ack ttl 126 Microsoft Windows RPC
+49677/tcp open  msrpc         syn-ack ttl 126 Microsoft Windows RPC
+49690/tcp open  msrpc         syn-ack ttl 126 Microsoft Windows RPC
+49694/tcp open  msrpc         syn-ack ttl 126 Microsoft Windows RPC
+49836/tcp open  msrpc         syn-ack ttl 126 Microsoft Windows RPC
+Service Info: Host: ATTACKTIVEDIREC; OS: Windows; CPE: cpe:/o:microsoft:windows
+
+Host script results:
+|_clock-skew: mean: 0s, deviation: 0s, median: 0s
+| p2p-conficker: 
+|   Checking for Conficker.C or higher...
+|   Check 1 (port 51004/tcp): CLEAN (Couldn't connect)
+|   Check 2 (port 60701/tcp): CLEAN (Couldn't connect)
+|   Check 3 (port 10392/udp): CLEAN (Timeout)
+|   Check 4 (port 27103/udp): CLEAN (Failed to receive data)
+|_  0/4 checks are positive: Host is CLEAN or ports are blocked
+| smb2-time: 
+|   date: 2026-06-18T03:40:17
+|_  start_date: N/A
+| smb2-security-mode: 
+|   3.1.1: 
+|_    Message signing enabled and required
+
+Read data files from: /usr/share/nmap
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Wed Jun 17 23:40:22 2026 -- 1 IP address (1 host up) scanned in 70.58 seconds
