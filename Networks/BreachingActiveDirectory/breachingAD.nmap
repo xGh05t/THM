@@ -1,0 +1,32 @@
+# Nmap 7.99 scan initiated Mon Aug 31 12:40:56 2026 as: /usr/lib/nmap/nmap --privileged -vvv -p 22,53,88,135,139,389,445,464,593,636,3269,3268,5985,9389,49666,49668,49669,49670,49671,49673,49704,49863 -4 -n -Pn -sV -sC -oN breachingAD.nmap 10.200.70.101
+Nmap scan report for 10.200.70.101
+Host is up, received user-set (0.11s latency).
+Scanned at 2026-08-31 12:40:56 EDT for 31s
+
+PORT      STATE    SERVICE          REASON          VERSION
+22/tcp    filtered ssh              no-response
+53/tcp    filtered domain           no-response
+88/tcp    filtered kerberos-sec     no-response
+135/tcp   filtered msrpc            no-response
+139/tcp   filtered netbios-ssn      no-response
+389/tcp   filtered ldap             no-response
+445/tcp   filtered microsoft-ds     no-response
+464/tcp   filtered kpasswd5         no-response
+593/tcp   filtered http-rpc-epmap   no-response
+636/tcp   filtered ldapssl          no-response
+3268/tcp  filtered globalcatLDAP    no-response
+3269/tcp  filtered globalcatLDAPssl no-response
+5985/tcp  filtered wsman            no-response
+9389/tcp  open     adws?            syn-ack ttl 127
+49666/tcp filtered unknown          no-response
+49668/tcp filtered unknown          no-response
+49669/tcp filtered unknown          no-response
+49670/tcp filtered unknown          no-response
+49671/tcp filtered unknown          no-response
+49673/tcp filtered unknown          no-response
+49704/tcp filtered unknown          no-response
+49863/tcp filtered unknown          no-response
+
+Read data files from: /usr/share/nmap
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Mon Aug 31 12:41:27 2026 -- 1 IP address (1 host up) scanned in 31.42 seconds
