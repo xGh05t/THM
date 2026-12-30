@@ -1,0 +1,24 @@
+Timberline Device Health Agent
+Release notes - version 1.0.0 (pilot)
+
+First pilot release for Cypher Stream Utility District admin jumpboxes.
+
+What it does
+- Runs as a Windows service (TimberlineDHS) and checks device health
+  on a fixed interval.
+- Shows status in a tray icon for the logged-on user: host, IP, asset tag,
+  status, last check-in and version.
+- Restarts itself after an error. Windows keeps a crash dump for support.
+- Debug logging for Timberline support engineers (support mode). Off by
+  default.
+
+Known issues
+- The tray shows in the first interactive session only. A second RDP
+  session on the same box gets no tray icon.
+- The tray can take up to a minute to appear after a reboot.
+- Last check-in shows N/A until the first check completes.
+- No central dashboard yet. Status is local to each box for the pilot.
+
+Not in this release
+- Automatic updates
+- Email alerts

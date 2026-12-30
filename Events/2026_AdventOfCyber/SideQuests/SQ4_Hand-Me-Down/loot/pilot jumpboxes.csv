@@ -1,0 +1,6 @@
+Hostname,AssetTag,Location,AgentVersion,Status,Notes
+TBL-JUMP-01,TBL-004821,District office,1.0.0,Installed,demo box
+TBL-JUMP-02,TBL-004822,Pump house 2,1.0.0,Installed,
+TBL-JUMP-03,TBL-004823,Relay station 4,1.0.0,Pending,waiting on change window
+TBL-JUMP-04,TBL-004824,Treatment works,-,Not started,box due for rebuild first
+TBL-JUMP-05,TBL-004825,District office,1.0.0,Installed,tray slow after reboot

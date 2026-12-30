@@ -1,0 +1,27 @@
+TDHA pilot install - TBL-JUMP-01
+Agent version 1.0.0
+
+Before
+[x] box confirmed on the District pilot list
+[x] admin RDP session only, nobody else logged on
+[x] free disk space OK (more than 10 GB on C:)
+[x] install kit copied to C:\Temp
+
+Install
+[x] installer run elevated, no errors
+[x] service TimberlineDHS present, startup type Automatic
+[x] recovery set: restart service after failure
+[x] service started
+
+Check
+[x] tray icon shows in the user session
+[x] tooltip: Status: Healthy / Debug logging: Off
+[x] tray menu: Managed by Timberline Systems
+[x] asset tag in tray matches sticker (TBL-004821)
+[x] version in tray About box: 1.0.0
+[x] Application log: no agent errors after 10 min
+
+After
+[x] install kit removed from C:\Temp
+[ ] install report to District IT
+[ ] add box to monthly health summary

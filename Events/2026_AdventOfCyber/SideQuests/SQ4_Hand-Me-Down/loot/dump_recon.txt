@@ -1,0 +1,448 @@
+Opened log file '\\tsclient\Public\dump_recon.txt'
+
+************* Preparing the environment for Debugger Extensions Gallery repositories **************
+   ExtensionRepository : Implicit
+   UseExperimentalFeatureForNugetShare : true
+   AllowNugetExeUpdate : true
+   NonInteractiveNuget : true
+   AllowNugetMSCredentialProviderInstall : true
+   AllowParallelInitializationOfLocalRepositories : true
+
+   EnableRedirectToV8JsProvider : false
+
+   -- Configuring repositories
+      ----> Repository : LocalInstalled, Enabled: true
+      ----> Repository : UserExtensions, Enabled: true
+
+>>>>>>>>>>>>> Preparing the environment for Debugger Extensions Gallery repositories completed, duration 1.110 seconds
+
+************* Waiting for Debugger Extensions Gallery to Initialize **************
+
+>>>>>>>>>>>>> Waiting for Debugger Extensions Gallery to Initialize completed, duration 0.094 seconds
+   ----> Repository : LocalInstalled, Enabled: true, Packages count: 29
+   ----> Repository : UserExtensions, Enabled: true, Packages count: 0
+
+Microsoft (R) Windows Debugger Version 10.0.26100.1742 AMD64
+Copyright (c) Microsoft Corporation. All rights reserved.
+
+
+Loading Dump File [C:\ProgramData\Timberline Systems\Device Health\crashdumps\svchost.exe.4392.dmp]
+User Mini Dump File with Full Memory: Only application data is available
+
+
+************* Path validation summary **************
+Response                         Time (ms)     Location
+Deferred                                       srv*C:\symCache
+
+************* Path validation summary **************
+Response                         Time (ms)     Location
+Deferred                                       srv*C:\symCache
+Symbol search path is: srv*C:\symCache
+Executable search path is: srv*C:\symCache
+Windows 10 Version 17763 MP (2 procs) Free x64
+Product: Server, suite: TerminalServer DataCenter SingleUserTS
+Edition build lab: 17763.1.amd64fre.rs5_release.180914-1434
+Debug session time: Mon Nov 23 01:54:23.000 2026 (UTC + 0:00)
+System Uptime: 0 days 3:00:38.187
+Process Uptime: 0 days 0:01:48.000
+.NatVis script successfully loaded from 'C:\Program Files\Windows Kits\10\Debuggers\x64\Visualizers\atlmfc.natvis'
+NatVis script successfully loaded from 'C:\Program Files\Windows Kits\10\Debuggers\x64\Visualizers\ObjectiveC.natvis'
+NatVis script successfully loaded from 'C:\Program Files\Windows Kits\10\Debuggers\x64\Visualizers\concurrency.natvis'
+NatVis script successfully loaded from 'C:\Program Files\Windows Kits\10\Debuggers\x64\Visualizers\cpp_rest.natvis'
+NatVis script successfully loaded from 'C:\Program Files\Windows Kits\10\Debuggers\x64\Visualizers\stl.natvis'
+NatVis script successfully loaded from 'C:\Program Files\Windows Kits\10\Debuggers\x64\Visualizers\Windows.Data.Json.natvis'
+NatVis script successfully loaded from 'C:\Program Files\Windows Kits\10\Debuggers\x64\Visualizers\Windows.Devices.Geolocation.natvis'
+NatVis script successfully loaded from 'C:\Program Files\Windows Kits\10\Debuggers\x64\Visualizers\Windows.Devices.Sensors.natvis'
+NatVis script successfully loaded from 'C:\Program Files\Windows Kits\10\Debuggers\x64\Visualizers\Windows.Media.natvis'
+NatVis script successfully loaded from 'C:\Program Files\Windows Kits\10\Debuggers\x64\Visualizers\windows.natvis'
+NatVis script successfully loaded from 'C:\Program Files\Windows Kits\10\Debuggers\x64\Visualizers\winrt.natvis'
+............................
+This dump file has an exception of interest stored in it.
+The stored exception information can be accessed via .ecxr.
+(1128.d58): Security check failure or stack buffer overrun - code c0000409 (first/second chance not available)
+Subcode: 0x2 FAST_FAIL_STACK_COOKIE_CHECK_FAILURE 
+For analysis of this file, run !analyze -v
+*** WARNING: Unable to verify checksum for timberlinehealthcore.dll
+timberlinehealthcore!_report_gsfailure+0x1d:
+00007ffe`ffd22a19 cd29            int     29h
+0:001> .reload /f; ||; lm; .ecxr; k; x TimberlineHealthCore!*; x TimberlineHealthExt!*; q
+.........*** WARNING: Unable to verify checksum for timberlinehealthcore.dll
+....
+
+Press ctrl-c (cdb, kd, ntsd) or ctrl-break (windbg) to abort symbol loads that take too long.
+Run !sym noisy before .reload to track down problems loading symbols.
+
+................
+.  0 Full memory user mini dump: C:\ProgramData\Timberline Systems\Device Health\crashdumps\svchost.exe.4392.dmp
+start             end                 module name
+00007ff7`cd1f0000 00007ff7`cd200000   svchost    (pdb symbols)          c:\symcache\svchost.pdb\B4C7CEA6545CA2C00C89015EB25766771\svchost.pdb
+00007ffe`f4050000 00007ffe`f406e000   VCRUNTIME140   (private pdb symbols)  c:\symcache\vcruntime140.amd64.pdb\7426E9E0F7C333F7700A9417D7CDD3251\vcruntime140.amd64.pdb
+00007ffe`ffd20000 00007ffe`ffd30000   timberlinehealthcore C (pdb symbols)          c:\symcache\TimberlineHealthCore.pdb\499F14608576482EB63B68D2675E88A81\TimberlineHealthCore.pdb
+00007fff`0a6e0000 00007fff`0a6f3000   wtsapi32   (pdb symbols)          c:\symcache\wtsapi32.pdb\CCF42567326B35A9415CDBAFBBE00DC91\wtsapi32.pdb
+00007fff`0dc20000 00007fff`0dc48000   wldp       (pdb symbols)          c:\symcache\WLDP.pdb\860B8E92FF2A9008EC4FC67F947FE4E11\WLDP.pdb
+00007fff`0e080000 00007fff`0e0d8000   winsta     (pdb symbols)          c:\symcache\winsta.pdb\33E500D82C33218D4AD47584425534491\winsta.pdb
+00007fff`0e0e0000 00007fff`0e109000   userenv    (pdb symbols)          c:\symcache\userenv.pdb\53EFAFB5A04CBE642BA6170D359979291\userenv.pdb
+00007fff`0e110000 00007fff`0e140000   sspicli    (pdb symbols)          c:\symcache\sspicli.pdb\3ED46844DBD752EFF6DFD67FE8E702471\sspicli.pdb
+00007fff`0e240000 00007fff`0e252000   msasn1     (pdb symbols)          c:\symcache\msasn1.pdb\E88BEBE4F5969DF94982708349B565621\msasn1.pdb
+00007fff`0e260000 00007fff`0e283000   profapi    (pdb symbols)          c:\symcache\profapi.pdb\515E7858054365EA95F243F7ED6C0CDA1\profapi.pdb
+00007fff`0e2b0000 00007fff`0e2d6000   bcrypt     (pdb symbols)          c:\symcache\bcrypt.pdb\BBF8491087C199EF60BF77AC95C8A7A21\bcrypt.pdb
+00007fff`0e2e0000 00007fff`0e3da000   ucrtbase   (pdb symbols)          c:\symcache\ucrtbase.pdb\263CA8A1B1841C0AC418DA5ED459DECB1\ucrtbase.pdb
+00007fff`0e490000 00007fff`0e530000   msvcp_win   (pdb symbols)          c:\symcache\msvcp_win.pdb\FE556B7A0B1E335F45EEE072EC5B355D1\msvcp_win.pdb
+00007fff`0e530000 00007fff`0e5b2000   bcryptPrimitives   (pdb symbols)          c:\symcache\bcryptprimitives.pdb\598764AD56BE50DB6ECA8A7D620D56221\bcryptprimitives.pdb
+00007fff`0e5c0000 00007fff`0e621000   wintrust   (pdb symbols)          c:\symcache\wintrust.pdb\682350BE185B672A928E2B20925701571\wintrust.pdb
+00007fff`0e630000 00007fff`0e650000   win32u     (pdb symbols)          c:\symcache\win32u.pdb\46D0AE194A8E141FD1904D94D8AD40DD1\win32u.pdb
+00007fff`0e670000 00007fff`0e81e000   gdi32full   (pdb symbols)          c:\symcache\gdi32full.pdb\6295B68FCC15EB5397EE03C32F89C5831\gdi32full.pdb
+00007fff`0e820000 00007fff`0ea53000   crypt32    (pdb symbols)          c:\symcache\crypt32.pdb\C4B1AA18C60041EEBBFA474906A91A401\crypt32.pdb
+00007fff`0f200000 00007fff`0f49f000   KERNELBASE   (pdb symbols)          c:\symcache\kernelbase.pdb\EFD65A63BBFE0B2B23B2FB3300ADA9751\kernelbase.pdb
+00007fff`0f4a0000 00007fff`0f54a000   advapi32   (pdb symbols)          c:\symcache\advapi32.pdb\B1B55C37523C8B21232499E9611E89471\advapi32.pdb
+00007fff`11270000 00007fff`11407000   user32     (pdb symbols)          c:\symcache\user32.pdb\ED52A7697ED53BA04F6B049BBACDDC421\user32.pdb
+00007fff`11710000 00007fff`1182a000   rpcrt4     (pdb symbols)          c:\symcache\rpcrt4.pdb\8AE89494048E3FAD86AC8C9A5AE659311\rpcrt4.pdb
+00007fff`11910000 00007fff`119c3000   kernel32   (pdb symbols)          c:\symcache\kernel32.pdb\49009DC5705C5C997C7F70948703FCDA1\kernel32.pdb
+00007fff`119d0000 00007fff`11cfc000   combase    (private pdb symbols)  c:\symcache\combase.pdb\AE883D05738E17AC141F290EDBA322621\combase.pdb
+00007fff`11f00000 00007fff`11f29000   gdi32      (pdb symbols)          c:\symcache\gdi32.pdb\550852992CBBF9A22BD85EB43B233C481\gdi32.pdb
+00007fff`11f40000 00007fff`11f96000   shlwapi    (pdb symbols)          c:\symcache\shlwapi.pdb\239ED4A697192FD13F98698C705ECEE61\shlwapi.pdb
+00007fff`11fa0000 00007fff`12042000   sechost    (pdb symbols)          c:\symcache\sechost.pdb\B7B9884F6066FBC6FF55E98AFB03403D1\sechost.pdb
+00007fff`12050000 00007fff`120ee000   msvcrt     (pdb symbols)          c:\symcache\msvcrt.pdb\3780ABFBF3771B296F489F0A1F768E961\msvcrt.pdb
+00007fff`12280000 00007fff`1246f000   ntdll      (pdb symbols)          c:\symcache\ntdll.pdb\CB15D09503C9607DF137EDBF561A99C51\ntdll.pdb
+rax=0000000000000001 rbx=0000000000000000 rcx=0000000000000002
+rdx=00000235443a0000 rsi=0000000000000000 rdi=0000000000000000
+rip=00007ffeffd22a19 rsp=000000df0bdff950 rbp=0000000000000000
+ r8=00000235443d1d90  r9=0000000000000000 r10=00000235443a0000
+r11=000000df0bdff830 r12=0000000000000000 r13=0000000000000000
+r14=0000000000000000 r15=0000000000000000
+iopl=0         nv up ei pl nz na pe nc
+cs=0033  ss=002b  ds=002b  es=002b  fs=0053  gs=002b             efl=00000202
+timberlinehealthcore!_report_gsfailure+0x1d:
+00007ffe`ffd22a19 cd29            int     29h
+  *** Stack trace for last set context - .thread/.cxr resets it
+Child-SP          RetAddr               Call Site
+000000df`0bdff950 00007ffe`ffd21f2f     timberlinehealthcore!_report_gsfailure+0x1d
+000000df`0bdff990 00410041`00410041     timberlinehealthcore!GatherSessionAssetInfo+0xef
+000000df`0bdffa70 00000000`00000000     0x00410041`00410041
+00007ffe`ffd267ea timberlinehealthcore!`dllmain_crt_process_detach'::`1'::fin$0 (void)
+00007ffe`ffd240d0 timberlinehealthcore!__castguard_slow_path_compat_check (void)
+00007ffe`ffd2356c timberlinehealthcore!find_pe_section (void)
+00007ffe`ffd26803 timberlinehealthcore!`dllmain_crt_process_detach'::`1'::fin$1 (void)
+00007ffe`ffd23f48 timberlinehealthcore!__castguard_compat_check (void)
+00007ffe`ffd23314 timberlinehealthcore!dllmain_raw (void)
+00007ffe`ffd23ec4 timberlinehealthcore!__castguard_check_failure_os_handled_wrapper (void)
+00007ffe`ffd216a0 timberlinehealthcore!GetInteractiveUserToken (void)
+00007ffe`ffd22d38 timberlinehealthcore!capture_current_context (void)
+00007ffe`ffd21770 timberlinehealthcore!IsDebugLoggingEnabled (void)
+00007ffe`ffd21f40 timberlinehealthcore!ResolveExtDllPath (void)
+00007ffe`ffd23f24 timberlinehealthcore!__castguard_check_failure_user_handled_wrapper (void)
+00007ffe`ffd22f3c timberlinehealthcore!dllmain_crt_dispatch (void)
+00007ffe`ffd22550 timberlinehealthcore!ReportStatus (void)
+00007ffe`ffd231a0 timberlinehealthcore!dllmain_dispatch (void)
+00007ffe`ffd23388 timberlinehealthcore!__get_entropy (void)
+00007ffe`ffd267ce timberlinehealthcore!`dllmain_crt_process_attach'::`1'::fin$0 (void)
+00007ffe`ffd26822 timberlinehealthcore!`dllmain_dispatch'::`1'::filt$0 (void)
+00007ffe`ffd26865 timberlinehealthcore!__scrt_is_nonwritable_in_current_image$filt$0 (void)
+00007ffe`ffd21ff0 timberlinehealthcore!EnableDebugLogging (void)
+00007ffe`ffd235d0 timberlinehealthcore!is_potentially_valid_image_base (void)
+00007ffe`ffd22dc4 timberlinehealthcore!capture_previous_context (void)
+00007ffe`ffd21d00 timberlinehealthcore!LaunchTrayAsUser (void)
+00007ffe`ffd22610 timberlinehealthcore!WorkerThreadProc (void)
+00007ffe`ffd218e0 timberlinehealthcore!LoadAgentConfig (void)
+00007ffe`ffd21e40 timberlinehealthcore!GatherSessionAssetInfo (void)
+00007ffe`ffd230fc timberlinehealthcore!dllmain_crt_process_detach (void)
+00007ffe`ffd217e0 timberlinehealthcore!CloseLeftoverTrays (void)
+00007ffe`ffd22fa0 timberlinehealthcore!dllmain_crt_process_attach (void)
+00007ffe`ffd22640 timberlinehealthcore!ServiceCtrlHandlerEx (void)
+00007ffe`ffd21640 timberlinehealthcore!WaitCancel (void)
+00007ffe`ffd2e030 timberlinehealthcore!_guard_xfg_dispatch_icall_fptr = <no type information>
+00007ffe`ffd235c8 timberlinehealthcore!__scrt_narrow_environment_policy::initialize_environment (public: static int __cdecl __scrt_narrow_environment_policy::initialize_environment(void))
+00007ffe`ffd229b8 timberlinehealthcore!_raise_securityfailure (__raise_securityfailure)
+00007ffe`ffd234f0 timberlinehealthcore!__scrt_initialize_type_info (void __cdecl __scrt_initialize_type_info(void))
+00007ffe`ffd2ac08 timberlinehealthcore!_scrt_current_native_startup_state = <no type information>
+00007ffe`ffd2a380 timberlinehealthcore!_security_cookie_complement = <no type information>
+00007ffe`ffd24482 timberlinehealthcore!CloseHandle (CloseHandle)
+00007ffe`ffd23334 timberlinehealthcore!CRT_INIT (_CRT_INIT)
+00007ffe`ffd2c078 timberlinehealthcore!_imp_GetCurrentThreadId = <no type information>
+00007ffe`ffd2459c timberlinehealthcore!configure_narrow_argv (_configure_narrow_argv)
+00007ffe`ffd245d8 timberlinehealthcore!_vcrt_thread_attach (__vcrt_thread_attach)
+00007ffe`ffd257a0 timberlinehealthcore!guard_dispatch_icall_nop (_guard_dispatch_icall_nop)
+00007ffe`ffd2c0c8 timberlinehealthcore!_imp_CreateFileW = <no type information>
+00007ffe`ffd244f4 timberlinehealthcore!CreateThread (CreateThread)
+00007ffe`ffd24518 timberlinehealthcore!GetCurrentProcess (GetCurrentProcess)
+00007ffe`ffd28440 timberlinehealthcore!_xp_a = <no type information>
+00007ffe`ffd245e8 timberlinehealthcore!is_c_termination_complete (_is_c_termination_complete)
+00007ffe`ffd23d8c timberlinehealthcore!RTC_Initialize (_RTC_Initialize)
+00007ffe`ffd2c458 timberlinehealthcore!_imp__crt_atexit = <no type information>
+00007ffe`ffd245dc timberlinehealthcore!_vcrt_thread_detach (__vcrt_thread_detach)
+00007ffe`ffd24512 timberlinehealthcore!SetUnhandledExceptionFilter (SetUnhandledExceptionFilter)
+00007ffe`ffd2c408 timberlinehealthcore!_imp_terminate = <no type information>
+00007ffe`ffd23fc0 timberlinehealthcore!_castguard_slow_path_check_fastfail (__castguard_slow_path_check_fastfail)
+00007ffe`ffd29318 timberlinehealthcore!_rtc_taa = <no type information>
+00007ffe`ffd2c420 timberlinehealthcore!_imp__initterm_e = <no type information>
+00007ffe`ffd23e2c timberlinehealthcore!ReadPointerNoFence (ReadPointerNoFence)
+00007ffe`ffd2297a timberlinehealthcore!WTSEnumerateSessionsW (WTSEnumerateSessionsW)
+00007ffe`ffd2c460 timberlinehealthcore!api-ms-win-crt-runtime-l1-1-0_NULL_THUNK_DATA = <no type information>
+00007ffe`ffd24454 timberlinehealthcore!_scrt_is_ucrt_dll_in_use (__scrt_is_ucrt_dll_in_use)
+00007ffe`ffd245d4 timberlinehealthcore!_vcrt_initialize (__vcrt_initialize)
+00007ffe`ffd2c160 timberlinehealthcore!_imp_SetEvent = <no type information>
+00007ffe`ffd2c440 timberlinehealthcore!_imp__initialize_onexit_table = <no type information>
+00007ffe`ffd21390 timberlinehealthcore!RunWorker (RunWorker)
+00007ffe`ffd2e020 timberlinehealthcore!_guard_dispatch_icall_fptr = <no type information>
+00007ffe`ffd2c4c8 timberlinehealthcore!_imp__wcsnicmp = <no type information>
+00007ffe`ffd2c110 timberlinehealthcore!_imp_GetModuleHandleExW = <no type information>
+00007ffe`ffd290f8 timberlinehealthcore!_rtc_iaa = <no type information>
+00007ffe`ffd245d8 timberlinehealthcore!_acrt_thread_attach (__acrt_thread_attach)
+00007ffe`ffd2c000 timberlinehealthcore!_imp_RegisterServiceCtrlHandlerExW = <no type information>
+00007ffe`ffd23e28 timberlinehealthcore!ReadNoFence64 (ReadNoFence64)
+00007ffe`ffd2c398 timberlinehealthcore!_imp_WTSQueryUserToken = <no type information>
+00007ffe`ffd28000 timberlinehealthcore!_xc_a = <no type information>
+00007ffe`ffd2c080 timberlinehealthcore!_imp_GetStartupInfoW = <no type information>
+00007ffe`ffd288d8 timberlinehealthcore!pDefaultRawDllMain = <no type information>
+00007ffe`ffd2a3d0 timberlinehealthcore!_scrt_ucrt_dll_is_in_use = <no type information>
+00007ffe`ffd2451e timberlinehealthcore!IsProcessorFeaturePresent (IsProcessorFeaturePresent)
+00007ffe`ffd22992 timberlinehealthcore!DestroyEnvironmentBlock (DestroyEnvironmentBlock)
+00007ffe`ffd2c138 timberlinehealthcore!_imp_CreateToolhelp32Snapshot = <no type information>
+00007ffe`ffd2c230 timberlinehealthcore!_imp_PathRemoveFileSpecW = <no type information>
+00007ffe`ffd24578 timberlinehealthcore!wcsicmp (_wcsicmp)
+00007ffe`ffd22720 timberlinehealthcore!ServiceMain (ServiceMain)
+00007ffe`ffd244e2 timberlinehealthcore!GetLastError (GetLastError)
+00007ffe`ffd245eb timberlinehealthcore!memcpy (memcpy)
+00007ffe`ffd2c320 timberlinehealthcore!_imp_memset = <no type information>
+00007ffe`ffd245d4 timberlinehealthcore!_acrt_initialize (__acrt_initialize)
+00007ffe`ffd2c168 timberlinehealthcore!_imp_CreateEventW = <no type information>
+00007ffe`ffd2458a timberlinehealthcore!initterm (_initterm)
+00007ffe`ffd2ac80 timberlinehealthcore!_dyn_tls_init_callback = <no type information>
+00007ffe`ffd2c0e8 timberlinehealthcore!_imp_Sleep = <no type information>
+00007ffe`ffd2e040 timberlinehealthcore!_guard_xfg_table_dispatch_icall_fptr = <no type information>
+00007ffe`ffd28330 timberlinehealthcore!_xi_z = <no type information>
+00007ffe`ffd2c190 timberlinehealthcore!_imp_UnhandledExceptionFilter = <no type information>
+00007ffe`ffd2c4e0 timberlinehealthcore!_imp_wcslen = <no type information>
+00007ffe`ffd2c2a8 timberlinehealthcore!USERENV_NULL_THUNK_DATA = <no type information>
+00007ffe`ffd2455a timberlinehealthcore!_C_specific_handler (__C_specific_handler)
+00007ffe`ffd244fa timberlinehealthcore!RtlCaptureContext (RtlCaptureContext)
+00007ffe`ffd2c238 timberlinehealthcore!_imp_PathAppendW = <no type information>
+00007ffe`ffd245dc timberlinehealthcore!_acrt_thread_detach (__acrt_thread_detach)
+00007ffe`ffd244be timberlinehealthcore!lstrcpyW (lstrcpyW)
+00007ffe`ffd24584 timberlinehealthcore!strnicmp (_strnicmp)
+00007ffe`ffd239c4 timberlinehealthcore!_scrt_uninitialize_crt (__scrt_uninitialize_crt)
+00007ffe`ffd23c84 timberlinehealthcore!_scrt_initialize_mta (__scrt_initialize_mta)
+00007ffe`ffd22e7c timberlinehealthcore!_GSHandlerCheckCommon (__GSHandlerCheckCommon)
+00007ffe`ffd238d4 timberlinehealthcore!_scrt_is_nonwritable_in_current_image (__scrt_is_nonwritable_in_current_image)
+00007ffe`ffd245c6 timberlinehealthcore!cexit (_cexit)
+00007ffe`ffd257c0 timberlinehealthcore!guard_xfg_dispatch_icall_nop (_guard_xfg_dispatch_icall_nop)
+00007ffe`ffd237dc timberlinehealthcore!_scrt_initialize_crt (__scrt_initialize_crt)
+00007ffe`ffd245e0 timberlinehealthcore!_acrt_uninitialize (__acrt_uninitialize)
+00007ffe`ffd2c4e8 timberlinehealthcore!api-ms-win-crt-string-l1-1-0_NULL_THUNK_DATA = <no type information>
+00007ffe`ffd2298c timberlinehealthcore!CreateEnvironmentBlock (CreateEnvironmentBlock)
+00007ffe`ffd245cc timberlinehealthcore!terminate (terminate)
+00007ffe`ffd23504 timberlinehealthcore!__scrt_uninitialize_type_info (void __cdecl __scrt_uninitialize_type_info(void))
+00007ffe`ffd2c0c0 timberlinehealthcore!_imp_SetEnvironmentVariableW = <no type information>
+00007ffe`ffd2457e timberlinehealthcore!wcsnicmp (_wcsnicmp)
+00007ffe`ffd2299e timberlinehealthcore!RegisterServiceCtrlHandlerExW (RegisterServiceCtrlHandlerExW)
+00007ffe`ffd23cf8 timberlinehealthcore!_scrt_set_unhandled_exception_filter (__scrt_set_unhandled_exception_filter)
+00007ffe`ffd24524 timberlinehealthcore!QueryPerformanceCounter (QueryPerformanceCounter)
+00007ffe`ffd23e30 timberlinehealthcore!_castguard_check_failure_debugbreak (__castguard_check_failure_debugbreak)
+00007ffe`ffd23f7c timberlinehealthcore!_castguard_slow_path_check_debugbreak (__castguard_slow_path_check_debugbreak)
+00007ffe`ffd245dc timberlinehealthcore!_scrt_stub_for_acrt_thread_detach (__scrt_stub_for_acrt_thread_detach)
+00007ffe`ffd23e84 timberlinehealthcore!_castguard_check_failure_os_handled (__castguard_check_failure_os_handled)
+00007ffe`ffd23784 timberlinehealthcore!_scrt_dllmain_uninitialize_c (__scrt_dllmain_uninitialize_c)
+00007ffe`ffd24536 timberlinehealthcore!GetSystemTimeAsFileTime (GetSystemTimeAsFileTime)
+00007ffe`ffd23a64 timberlinehealthcore!atexit (atexit)
+00007ffe`ffd2400c timberlinehealthcore!_castguard_slow_path_check_os_handled (__castguard_slow_path_check_os_handled)
+00007ffe`ffd2c300 timberlinehealthcore!_imp___current_exception = <no type information>
+00007ffe`ffd2c3a0 timberlinehealthcore!_imp_WTSEnumerateSessionsW = <no type information>
+00007ffe`ffd245d4 timberlinehealthcore!_scrt_stub_for_acrt_initialize (__scrt_stub_for_acrt_initialize)
+00007ffe`ffd28660 timberlinehealthcore!_xt_a = <no type information>
+00007ffe`ffd2ac60 timberlinehealthcore!_scrt_debugger_hook_flag = <no type information>
+00007ffe`ffd2453c timberlinehealthcore!InitializeSListHead (InitializeSListHead)
+00007ffe`ffd2c188 timberlinehealthcore!_imp_GetCurrentProcess = <no type information>
+00007ffe`ffd2c428 timberlinehealthcore!_imp__seh_filter_dll = <no type information>
+00007ffe`ffd2450c timberlinehealthcore!UnhandledExceptionFilter (UnhandledExceptionFilter)
+00007ffe`ffd2456c timberlinehealthcore!_current_exception_context (__current_exception_context)
+00007ffe`ffd22500 timberlinehealthcore!DllMain (DllMain)
+00007ffe`ffd245d8 timberlinehealthcore!_scrt_stub_for_acrt_thread_attach (__scrt_stub_for_acrt_thread_attach)
+00007ffe`ffd23dd8 timberlinehealthcore!RTC_Terminate (_RTC_Terminate)
+00007ffe`ffd2c4d0 timberlinehealthcore!_imp__wcsicmp = <no type information>
+00007ffe`ffd2c328 timberlinehealthcore!_imp___C_specific_handler = <no type information>
+00007ffe`ffd2c178 timberlinehealthcore!_imp_RtlCaptureContext = <no type information>
+00007ffe`ffd24008 timberlinehealthcore!_castguard_slow_path_check_nop (__castguard_slow_path_check_nop)
+00007ffe`ffd2c1a0 timberlinehealthcore!KERNEL32_NULL_THUNK_DATA = <no type information>
+00007ffe`ffd2448e timberlinehealthcore!Sleep (Sleep)
+00007ffe`ffd244c4 timberlinehealthcore!MultiByteToWideChar (MultiByteToWideChar)
+00007ffe`ffd244b2 timberlinehealthcore!GetProcAddress (GetProcAddress)
+00007ffe`ffd2c158 timberlinehealthcore!_imp_GetLastError = <no type information>
+00007ffe`ffd22e58 timberlinehealthcore!_GSHandlerCheck (__GSHandlerCheck)
+00007ffe`ffd2a3a0 timberlinehealthcore!_isa_inverted = <no type information>
+00007ffe`ffd2e010 timberlinehealthcore!_guard_xfg_check_icall_fptr = <no type information>
+00007ffe`ffd245a2 timberlinehealthcore!initialize_narrow_environment (_initialize_narrow_environment)
+00007ffe`ffd2c57c timberlinehealthcore!_IMPORT_DESCRIPTOR_SHLWAPI = <no type information>
+00007ffe`ffd23e80 timberlinehealthcore!_castguard_check_failure_nop (__castguard_check_failure_nop)
+00007ffe`ffd2a3ac timberlinehealthcore!_isa_enabled = <no type information>
+00007ffe`ffd23ee0 timberlinehealthcore!_castguard_check_failure_user_handled (__castguard_check_failure_user_handled)
+00007ffe`ffd2c568 timberlinehealthcore!_IMPORT_DESCRIPTOR_ADVAPI32 = <no type information>
+00007ffe`ffd244e8 timberlinehealthcore!SetEvent (SetEvent)
+00007ffe`ffd2c430 timberlinehealthcore!_imp__crt_at_quick_exit = <no type information>
+00007ffe`ffd2c0a8 timberlinehealthcore!_imp_GetCurrentProcessId = <no type information>
+00007ffe`ffd2c0e0 timberlinehealthcore!_imp_WaitForSingleObject = <no type information>
+00007ffe`ffd245a8 timberlinehealthcore!initialize_onexit_table (_initialize_onexit_table)
+00007ffe`ffd23d0c timberlinehealthcore!_scrt_stub_for_initialize_mta (__scrt_stub_for_initialize_mta)
+00007ffe`ffd2ac10 timberlinehealthcore!_scrt_native_startup_lock = <no type information>
+00007ffe`ffd2410c timberlinehealthcore!guard_rf_checks_enforced (_guard_rf_checks_enforced)
+00007ffe`ffd245e0 timberlinehealthcore!_vcrt_uninitialize (__vcrt_uninitialize)
+00007ffe`ffd2c0b8 timberlinehealthcore!_imp_IsProcessorFeaturePresent = <no type information>
+00007ffe`ffd2c540 timberlinehealthcore!_IMPORT_DESCRIPTOR_WTSAPI32 = <no type information>
+00007ffe`ffd2c554 timberlinehealthcore!_IMPORT_DESCRIPTOR_USERENV = <no type information>
+00007ffe`ffd2c100 timberlinehealthcore!_imp_FreeLibrary = <no type information>
+00007ffe`ffd28e00 timberlinehealthcore!_CastGuardVftablesEnd = <no type information>
+00007ffe`ffd2c4d8 timberlinehealthcore!_imp__strnicmp = <no type information>
+00007ffe`ffd2c0f8 timberlinehealthcore!_imp_OpenProcess = <no type information>
+00007ffe`ffd236a0 timberlinehealthcore!_scrt_dllmain_before_initialize_c (__scrt_dllmain_before_initialize_c)
+00007ffe`ffd2333c timberlinehealthcore!DllMainCRTStartup (_DllMainCRTStartup)
+00007ffe`ffd2c418 timberlinehealthcore!_imp__initterm = <no type information>
+00007ffe`ffd23608 timberlinehealthcore!NtCurrentTeb (NtCurrentTeb)
+00007ffe`ffd2c108 timberlinehealthcore!_imp_GetModuleFileNameW = <no type information>
+00007ffe`ffd244ee timberlinehealthcore!CreateEventW (CreateEventW)
+00007ffe`ffd2c128 timberlinehealthcore!_imp_lstrcpyW = <no type information>
+00007ffe`ffd22986 timberlinehealthcore!WTSQueryUserToken (WTSQueryUserToken)
+00007ffe`ffd22be4 timberlinehealthcore!_report_securityfailureEx (__report_securityfailureEx)
+00007ffe`ffd2352c timberlinehealthcore!_scrt_initialize_default_local_stdio_options (__scrt_initialize_default_local_stdio_options)
+00007ffe`ffd2c240 timberlinehealthcore!SHLWAPI_NULL_THUNK_DATA = <no type information>
+00007ffe`ffd2c170 timberlinehealthcore!_imp_CreateThread = <no type information>
+00007ffe`ffd23a40 timberlinehealthcore!at_quick_exit (at_quick_exit)
+00007ffe`ffd23824 timberlinehealthcore!_scrt_initialize_onexit_tables (__scrt_initialize_onexit_tables)
+00007ffe`ffd2e000 timberlinehealthcore!_guard_check_icall_fptr = <no type information>
+00007ffe`ffd24500 timberlinehealthcore!RtlLookupFunctionEntry (RtlLookupFunctionEntry)
+00007ffe`ffd23a8c timberlinehealthcore!_crt_debugger_hook (__crt_debugger_hook)
+00007ffe`ffd2c0f0 timberlinehealthcore!_imp_TerminateProcess = <no type information>
+00007ffe`ffd2c298 timberlinehealthcore!_imp_CreateEnvironmentBlock = <no type information>
+00007ffe`ffd245ae timberlinehealthcore!register_onexit_function (_register_onexit_function)
+00007ffe`ffd23d0c timberlinehealthcore!_scrt_exe_initialize_mta (__scrt_exe_initialize_mta)
+00007ffe`ffd2c070 timberlinehealthcore!_imp_IsDebuggerPresent = <no type information>
+00007ffe`ffd28220 timberlinehealthcore!_xi_a = <no type information>
+00007ffe`ffd236f0 timberlinehealthcore!_scrt_dllmain_crt_thread_detach (__scrt_dllmain_crt_thread_detach)
+00007ffe`ffd23614 timberlinehealthcore!_scrt_acquire_startup_lock (__scrt_acquire_startup_lock)
+00007ffe`ffd2452a timberlinehealthcore!GetCurrentProcessId (GetCurrentProcessId)
+00007ffe`ffd23e54 timberlinehealthcore!_castguard_check_failure_fastfail (__castguard_check_failure_fastfail)
+00007ffe`ffd23c90 timberlinehealthcore!_scrt_is_managed_app (__scrt_is_managed_app)
+00007ffe`ffd23d10 timberlinehealthcore!_scrt_unhandled_exception_filter (__scrt_unhandled_exception_filter)
+00007ffe`ffd2447c timberlinehealthcore!ReadFile (ReadFile)
+00007ffe`ffd24596 timberlinehealthcore!seh_filter_dll (_seh_filter_dll)
+00007ffe`ffd2c450 timberlinehealthcore!_imp__execute_onexit_table = <no type information>
+00007ffe`ffd22b04 timberlinehealthcore!_report_rangecheckfailure (__report_rangecheckfailure)
+00007ffe`ffd288d8 timberlinehealthcore!pRawDllMain = <no type information>
+00007ffe`ffd24470 timberlinehealthcore!SetEnvironmentVariableW (SetEnvironmentVariableW)
+00007ffe`ffd245c0 timberlinehealthcore!crt_at_quick_exit (_crt_at_quick_exit)
+00007ffe`ffd24110 timberlinehealthcore!_isa_available_init (__isa_available_init)
+00007ffe`ffd2444c timberlinehealthcore!get_startup_argv_mode (_get_startup_argv_mode)
+00007ffe`ffd29208 timberlinehealthcore!_rtc_izz = <no type information>
+00007ffe`ffd2449a timberlinehealthcore!OpenProcess (OpenProcess)
+00007ffe`ffd22f10 timberlinehealthcore!_security_check_cookie (__security_check_cookie)
+00007ffe`ffd28110 timberlinehealthcore!_xc_z = <no type information>
+00007ffe`ffd2c330 timberlinehealthcore!VCRUNTIME140_NULL_THUNK_DATA = <no type information>
+00007ffe`ffd2c118 timberlinehealthcore!_imp_GetProcAddress = <no type information>
+00007ffe`ffd2c008 timberlinehealthcore!_imp_CreateProcessAsUserW = <no type information>
+00007ffe`ffd24566 timberlinehealthcore!_current_exception (__current_exception)
+00007ffe`ffd2a3b8 timberlinehealthcore!_memset_nt_threshold = <no type information>
+00007ffe`ffd245e4 timberlinehealthcore!_vcrt_uninitialize_critical (__vcrt_uninitialize_critical)
+00007ffe`ffd2c090 timberlinehealthcore!_imp_GetSystemTimeAsFileTime = <no type information>
+00007ffe`ffd2454e timberlinehealthcore!GetModuleHandleW (GetModuleHandleW)
+00007ffe`ffd236bc timberlinehealthcore!_scrt_dllmain_crt_thread_attach (__scrt_dllmain_crt_thread_attach)
+00007ffe`ffd24560 timberlinehealthcore!_std_type_info_destroy_list (__std_type_info_destroy_list)
+00007ffe`ffd2c308 timberlinehealthcore!_imp___current_exception_context = <no type information>
+00007ffe`ffd2c010 timberlinehealthcore!_imp_SetServiceStatus = <no type information>
+00007ffe`ffd2c148 timberlinehealthcore!_imp_Process32NextW = <no type information>
+00007ffe`ffd28c00 timberlinehealthcore!_CastGuardVftablesStart = <no type information>
+00007ffe`ffd2ac74 timberlinehealthcore!_avx10_version = <no type information>
+00007ffe`ffd23550 timberlinehealthcore!__scrt_narrow_argv_policy::configure_argv (public: static int __cdecl __scrt_narrow_argv_policy::configure_argv(void))
+00007ffe`ffd28550 timberlinehealthcore!_xp_z = <no type information>
+00007ffe`ffd244b8 timberlinehealthcore!LoadLibraryW (LoadLibraryW)
+00007ffe`ffd22980 timberlinehealthcore!WTSFreeMemory (WTSFreeMemory)
+00007ffe`ffd2c130 timberlinehealthcore!_imp_MultiByteToWideChar = <no type information>
+00007ffe`ffd29428 timberlinehealthcore!_rtc_tzz = <no type information>
+00007ffe`ffd28910 timberlinehealthcore!load_config_used = <no type information>
+00007ffe`ffd24488 timberlinehealthcore!WaitForSingleObject (WaitForSingleObject)
+00007ffe`ffd244a0 timberlinehealthcore!FreeLibrary (FreeLibrary)
+00007ffe`ffd23a80 timberlinehealthcore!_scrt_get_dyn_tls_init_callback (__scrt_get_dyn_tls_init_callback)
+00007ffe`ffd224c0 timberlinehealthcore!RtlSecureZeroMemory (RtlSecureZeroMemory)
+00007ffe`ffd2c150 timberlinehealthcore!_imp_DisableThreadLibraryCalls = <no type information>
+00007ffe`ffd2c180 timberlinehealthcore!_imp_RtlLookupFunctionEntry = <no type information>
+00007ffe`ffd2c0b0 timberlinehealthcore!_imp_QueryPerformanceCounter = <no type information>
+00007ffe`ffd2c5b8 timberlinehealthcore!_IMPORT_DESCRIPTOR_api-ms-win-crt-string-l1-1-0 = <no type information>
+00007ffe`ffd244a6 timberlinehealthcore!GetModuleFileNameW (GetModuleFileNameW)
+00007ffe`ffd245e4 timberlinehealthcore!_acrt_uninitialize_critical (__acrt_uninitialize_critical)
+00007ffe`ffd2c438 timberlinehealthcore!_imp__initialize_narrow_environment = <no type information>
+00007ffe`ffd2a398 timberlinehealthcore!_scrt_native_dllmain_reason = <no type information>
+00007ffe`ffd2c098 timberlinehealthcore!_imp_InitializeSListHead = <no type information>
+00007ffe`ffd2c140 timberlinehealthcore!_imp_Process32FirstW = <no type information>
+00007ffe`ffd2c0a0 timberlinehealthcore!_imp_RtlVirtualUnwind = <no type information>
+00007ffe`ffd2abe8 timberlinehealthcore!`__local_stdio_printf_options'::`2'::_OptionsStorage = <no type information>
+00007ffe`ffd23e24 timberlinehealthcore!guard_check_icall_nop (_guard_check_icall_nop)
+00007ffe`ffd245e0 timberlinehealthcore!_scrt_stub_for_acrt_uninitialize (__scrt_stub_for_acrt_uninitialize)
+00007ffe`ffd245e8 timberlinehealthcore!_scrt_stub_for_is_c_termination_complete (__scrt_stub_for_is_c_termination_complete)
+00007ffe`ffd22998 timberlinehealthcore!CreateProcessAsUserW (CreateProcessAsUserW)
+00007ffe`ffd2e060 timberlinehealthcore!_guard_memcpy_fptr = <no type information>
+00007ffe`ffd2c088 timberlinehealthcore!_imp_GetModuleHandleW = <no type information>
+00007ffe`ffd24590 timberlinehealthcore!initterm_e (_initterm_e)
+00007ffe`ffd23994 timberlinehealthcore!_scrt_release_startup_lock (__scrt_release_startup_lock)
+00007ffe`ffd229aa timberlinehealthcore!PathAppendW (PathAppendW)
+00007ffe`ffd229b0 timberlinehealthcore!PathRemoveFileSpecW (PathRemoveFileSpecW)
+00007ffe`ffd237c0 timberlinehealthcore!_scrt_dllmain_uninitialize_critical (__scrt_dllmain_uninitialize_critical)
+00007ffe`ffd2c310 timberlinehealthcore!_imp_memcpy = <no type information>
+00007ffe`ffd245e4 timberlinehealthcore!_scrt_stub_for_acrt_uninitialize_critical (__scrt_stub_for_acrt_uninitialize_critical)
+00007ffe`ffd244dc timberlinehealthcore!DisableThreadLibraryCalls (DisableThreadLibraryCalls)
+00007ffe`ffd244ca timberlinehealthcore!CreateToolhelp32Snapshot (CreateToolhelp32Snapshot)
+00007ffe`ffd2e050 timberlinehealthcore!_castguard_check_failure_os_handled_fptr = <no type information>
+00007ffe`ffd2a340 timberlinehealthcore!_security_cookie = <no type information>
+00007ffe`ffd244ac timberlinehealthcore!GetModuleHandleExW (GetModuleHandleExW)
+00007ffe`ffd23a9c timberlinehealthcore!_scrt_fastfail (__scrt_fastfail)
+00007ffe`ffd2c5cc timberlinehealthcore!_IMPORT_DESCRIPTOR_api-ms-win-crt-runtime-l1-1-0 = <no type information>
+00007ffe`ffd2c0d8 timberlinehealthcore!_imp_CloseHandle = <no type information>
+00007ffe`ffd2c390 timberlinehealthcore!_imp_WTSFreeMemory = <no type information>
+00007ffe`ffd288f0 timberlinehealthcore!_xmmffffffffffffffffffffffffffffffff = <no type information>
+00007ffe`ffd24494 timberlinehealthcore!TerminateProcess (TerminateProcess)
+00007ffe`ffd2c120 timberlinehealthcore!_imp_LoadLibraryW = <no type information>
+00007ffe`ffd2a3a8 timberlinehealthcore!_isa_available = <no type information>
+00007ffe`ffd23c3c timberlinehealthcore!_scrt_get_show_window_mode (__scrt_get_show_window_mode)
+00007ffe`ffd2c198 timberlinehealthcore!_imp_SetUnhandledExceptionFilter = <no type information>
+00007ffe`ffd2c2a0 timberlinehealthcore!_imp_DestroyEnvironmentBlock = <no type information>
+00007ffe`ffd23520 timberlinehealthcore!_local_stdio_scanf_options (__local_stdio_scanf_options)
+00007ffe`ffd2a3b0 timberlinehealthcore!_memset_fast_string_threshold = <no type information>
+00007ffe`ffd2c590 timberlinehealthcore!_IMPORT_DESCRIPTOR_KERNEL32 = <no type information>
+00007ffe`ffd2ac78 timberlinehealthcore!_favor = <no type information>
+00007ffe`ffd240f0 timberlinehealthcore!guard_icall_checks_enforced (_guard_icall_checks_enforced)
+00007ffe`ffd23414 timberlinehealthcore!_security_init_cookie (__security_init_cookie)
+00007ffe`ffd2406c timberlinehealthcore!_castguard_slow_path_check_user_handled (__castguard_slow_path_check_user_handled)
+00007ffe`ffd2c410 timberlinehealthcore!_imp__cexit = <no type information>
+00007ffe`ffd24530 timberlinehealthcore!GetCurrentThreadId (GetCurrentThreadId)
+00007ffe`ffd28770 timberlinehealthcore!_xt_z = <no type information>
+00007ffe`ffd24476 timberlinehealthcore!CreateFileW (CreateFileW)
+00007ffe`ffd2c018 timberlinehealthcore!ADVAPI32_NULL_THUNK_DATA = <no type information>
+00007ffe`ffd24506 timberlinehealthcore!RtlVirtualUnwind (RtlVirtualUnwind)
+00007ffe`ffd2365c timberlinehealthcore!_scrt_dllmain_after_initialize_c (__scrt_dllmain_after_initialize_c)
+00007ffe`ffd2c400 timberlinehealthcore!_imp__register_onexit_function = <no type information>
+00007ffe`ffd2370c timberlinehealthcore!_scrt_dllmain_exception_filter (__scrt_dllmain_exception_filter)
+00007ffe`ffd229fc timberlinehealthcore!_report_gsfailure (__report_gsfailure)
+00007ffe`ffd245ba timberlinehealthcore!crt_atexit (_crt_atexit)
+00007ffe`ffd23514 timberlinehealthcore!_local_stdio_printf_options (__local_stdio_printf_options)
+00007ffe`ffd239f8 timberlinehealthcore!onexit (_onexit)
+00007ffe`ffd2abd0 timberlinehealthcore!__type_info_root_node = <no type information>
+00007ffe`ffd2c5a4 timberlinehealthcore!_IMPORT_DESCRIPTOR_VCRUNTIME140 = <no type information>
+00007ffe`ffd244d6 timberlinehealthcore!Process32NextW (Process32NextW)
+00007ffe`ffd24572 timberlinehealthcore!wcslen (wcslen)
+00007ffe`ffd2c448 timberlinehealthcore!_imp__configure_narrow_argv = <no type information>
+00007ffe`ffd2c3a8 timberlinehealthcore!WTSAPI32_NULL_THUNK_DATA = <no type information>
+00007ffe`ffd24542 timberlinehealthcore!IsDebuggerPresent (IsDebuggerPresent)
+00007ffe`ffd229a4 timberlinehealthcore!SetServiceStatus (SetServiceStatus)
+00007ffe`ffd2c318 timberlinehealthcore!_imp___std_type_info_destroy_list = <no type information>
+00007ffe`ffd23f6c timberlinehealthcore!_castguard_set_user_handler (__castguard_set_user_handler)
+00007ffe`ffd23c8c timberlinehealthcore!_scrt_initialize_winrt (__scrt_initialize_winrt)
+00007ffe`ffd245b4 timberlinehealthcore!execute_onexit_table (_execute_onexit_table)
+00007ffe`ffd2ac68 timberlinehealthcore!_castguard_check_failure_user_handled_fptr = <no type information>
+00007ffe`ffd24554 timberlinehealthcore!memset (memset)
+00007ffe`ffd2c5e0 timberlinehealthcore!_NULL_IMPORT_DESCRIPTOR = <no type information>
+00007ffe`ffd22b20 timberlinehealthcore!_report_securityfailure (__report_securityfailure)
+00007ffe`ffd24548 timberlinehealthcore!GetStartupInfoW (GetStartupInfoW)
+00007ffe`ffd244d0 timberlinehealthcore!Process32FirstW (Process32FirstW)
+00007ffe`ffd2c0d0 timberlinehealthcore!_imp_ReadFile = <no type information>
+00007ffe`ffd2abf8 timberlinehealthcore!`__local_stdio_scanf_options'::`2'::_OptionsStorage = <no type information>
+                                                                                    ^ Couldn't resolve '.reload /f; ||; lm; .ecxr; k; x TimberlineHealthCore'
+0:001> 
+0:001> 
+0:001> .logopen \\tsclient\Public\core_disasm.txt
+Closing open log file \\tsclient\Public\dump_recon.txt

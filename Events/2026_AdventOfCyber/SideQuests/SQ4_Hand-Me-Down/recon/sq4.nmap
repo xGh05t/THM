@@ -1,0 +1,53 @@
+# Nmap 7.991 scan initiated Tue Dec 29 20:25:31 2026 as: /usr/lib/nmap/nmap --privileged -vvv -p 22,3389 -4 -Pn -n -sV -sC -oN sq4.nmap 10.64.132.75
+Nmap scan report for 10.64.132.75
+Host is up, received user-set (0.035s latency).
+Scanned at 2026-12-29 20:25:31 EST for 20s
+
+PORT     STATE SERVICE       REASON          VERSION
+22/tcp   open  ssh           syn-ack ttl 126 OpenSSH for_Windows_9.5 (protocol 2.0)
+3389/tcp open  ms-wbt-server syn-ack ttl 126 Microsoft Terminal Services
+|_ssl-date: 2026-12-30T01:25:46+00:00; -1s from scanner time.
+| ssl-cert: Subject: commonName=TBL-JUMP-01
+| Issuer: commonName=TBL-JUMP-01
+| Public Key type: rsa
+| Public Key bits: 2048
+| Signature Algorithm: sha256WithRSAEncryption
+| Not valid before: 2026-11-19T22:28:03
+| Not valid after:  2027-05-21T22:28:03
+| MD5:     db45 dcb0 2540 9cb4 bc2f a55f 395b 3998
+| SHA-1:   fea9 e49f 73d0 c92e 91f6 893f a502 aae3 8cb9 657e
+| SHA-256: a6fa 6b4c 0d52 5f2f 99ff 1020 302a b05e 92b4 f6ae dbb0 7ac2 2df0 37fa bb4c a2ce
+| -----BEGIN CERTIFICATE-----
+| MIIC2jCCAcKgAwIBAgIQca/fFwkgVKtPt16c5POtiTANBgkqhkiG9w0BAQsFADAW
+| MRQwEgYDVQQDEwtUQkwtSlVNUC0wMTAeFw0yNjExMTkyMjI4MDNaFw0yNzA1MjEy
+| MjI4MDNaMBYxFDASBgNVBAMTC1RCTC1KVU1QLTAxMIIBIjANBgkqhkiG9w0BAQEF
+| AAOCAQ8AMIIBCgKCAQEAttG1o9lCBZ62VlxNMd3WXVt/yy9WvPJDkUPohLbnK6cT
+| DYF4Orvv9yx15aswm3iCUT8UIcwNfXhiVODAfIamrNhltVYpnziSC2Osa/fTxenK
+| +zg4ZASeqJAMx+gBU6+4aIF9qXG9xe8T/mBaHHBSTsS26EJzTRShpuvVmD+50Vdk
+| gNv130JOMIAowyV39Hr1nh0xLXjU1hHWsKcL4Qin17fWCIUVi3VXD7CWgH82faxy
+| s5adzwYMI3Gy3vdNOhgJ9aywG0h108EJXX1oQY0JkImLs7dLqbgj36Qxb7Tz3i7S
+| Sy95OiuY41QLuemByLR6df1iDqmYSRocLrabVScL1QIDAQABoyQwIjATBgNVHSUE
+| DDAKBggrBgEFBQcDATALBgNVHQ8EBAMCBDAwDQYJKoZIhvcNAQELBQADggEBAGyZ
+| NK7zqtt+TTvNCBBSKYs06YVhtfJnUAKldzFfyX0LceMVtiNoOZHq5I9YQ0+IJGLs
+| 4Wdb9uQJmaVFc11BOaxkCKGt4Uavr0bruI+Z78eILn3NBbkmQzKr0KzTbXZndc+U
+| cqr+ldjMeq2eaGQH8F5qqlGpK1sku2GqI/KB5TxMilpjfnm/oIZjtm++90jmHWW8
+| SzjPDvCPSKx92h+B30ObGFvUc1XuSEijt+UdJdkeFWzFIh8p3BZgjP6uNkjb7bBh
+| yw1oHyDYdgy5UsueLQARjxcotUu9K75w4Gvkf685mjXggz9kyMtCVDpVnuMYCIVr
+| xSgBWXODxXKvnB+DN70=
+|_-----END CERTIFICATE-----
+| rdp-ntlm-info: 
+|   Target_Name: TBL-JUMP-01
+|   NetBIOS_Domain_Name: TBL-JUMP-01
+|   NetBIOS_Computer_Name: TBL-JUMP-01
+|   DNS_Domain_Name: TBL-JUMP-01
+|   DNS_Computer_Name: TBL-JUMP-01
+|   Product_Version: 10.0.17763
+|_  System_Time: 2026-12-30T01:25:38+00:00
+Service Info: OS: Windows; CPE: cpe:/o:microsoft:windows
+
+Host script results:
+|_clock-skew: mean: 0s, deviation: 0s, median: -1s
+
+Read data files from: /usr/share/nmap
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Tue Dec 29 20:25:51 2026 -- 1 IP address (1 host up) scanned in 20.49 seconds

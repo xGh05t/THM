@@ -1,0 +1,44 @@
+Timberline Device Health Agent 1.0 - Troubleshooting
+DRAFT - for pilot sites. Not final, tidy up before it goes in the support pack.
+
+Service:  TimberlineDHS (Timberline Device Health Service)
+Tray:     TimberlineHealthTray.exe (Timberline icon next to the clock)
+Normal:   tray tooltip shows "Status: Healthy" and "Debug logging: Off"
+
+1. Basic troubleshooting
+------------------------
+Try these in order. Most issues clear after a) or b).
+
+a) Restart the agent service.
+   services.msc > Timberline Device Health Service > Restart
+   or from an admin prompt: sc stop TimberlineDHS, then sc start TimberlineDHS
+   The tray closes and comes back on its own after a few seconds.
+
+b) Tray missing, frozen or showing old status:
+   Task Manager > Details > TimberlineHealthTray.exe > End task.
+   Don't start it again yourself. The agent brings the tray back within
+   a few seconds.
+
+c) Still not right? Reboot the jumpbox. The service starts automatically.
+
+2. Agent restarts or the tray flickers
+--------------------------------------
+If the agent restarts or the tray flickers off and back on, the agent hit
+an error and Windows restarted it. Windows saved a crash dump to the
+agent's crashdumps folder. Leave the dump where it is and mention it when
+you raise the ticket.
+
+3. Advanced: enable debug logging
+---------------------------------
+Only if section 1 didn't fix it, and only with Timberline support involved.
+
+The agent has a debug mode. When you enable debug logging, the agent loads
+its support extension and relaunches the tray in support mode, so an
+engineer can work with the agent from the user's session. The tray icon
+changes colour and shows "Debug logging: On" while support mode is active.
+
+Your Timberline engineer places the debug switch for you. Ask them to turn
+debug logging off again when you're finished.
+
+TODO - screenshots of both tray states
+TODO - this goes on the support share, not in C:\Temp
