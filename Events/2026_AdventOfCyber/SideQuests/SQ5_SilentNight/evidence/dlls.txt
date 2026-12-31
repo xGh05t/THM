@@ -1,0 +1,12 @@
+﻿Volatility 3 Framework 2.28.2
+
+PID	Process	Base	Size	Name	Path	LoadCount	LoadTime	File output
+
+8844	DepotView.exe	0x7ff63fd20000	0x7000	DepotView.exe	C:\Users\clara.frost\AppData\Local\CypherCreek\DepotView\DepotView.exe	-1	2026-11-25 14:15:19.000000 UTC	pid.8844.DepotView.exe.0x17b34092730.0x7ff63fd20000.dmp
+8844	DepotView.exe	0x7fff20490000	0x1f8000	ntdll.dll	C:\Windows\SYSTEM32\ntdll.dll	-1	2026-11-25 14:15:19.000000 UTC	pid.8844.ntdll.dll.0x17b340925a0.0x7fff20490000.dmp
+8844	DepotView.exe	0x7fff1f270000	0xbd000	KERNEL32.DLL	C:\Windows\System32\KERNEL32.DLL	-1	2026-11-25 14:15:19.000000 UTC	pid.8844.KERNEL32.DLL.0x17b34092bf0.0x7fff1f270000.dmp
+8844	DepotView.exe	0x7fff1dd50000	0x2ce000	KERNELBASE.dll	C:\Windows\System32\KERNELBASE.dll	-1	2026-11-25 14:15:19.000000 UTC	pid.8844.KERNELBASE.dll.0x17b34093200.0x7fff1dd50000.dmp
+8844	DepotView.exe	0x7fff1b400000	0x90000	apphelp.dll	C:\Windows\SYSTEM32\apphelp.dll	-1	2026-11-25 14:15:19.000000 UTC	pid.8844.apphelp.dll.0x17b340945c0.0x7fff1b400000.dmp
+8844	DepotView.exe	0x7fff00690000	0x7000	VERSION.dll	C:\Users\clara.frost\AppData\Local\CypherCreek\DepotView\VERSION.dll	6	2026-11-25 14:15:19.000000 UTC	pid.8844.VERSION.dll.0x17b34097a00.0x7fff00690000.dmp
+8844	DepotView.exe	0x7fff17310000	0xa000	version.dll	C:\Windows\system32\version.dll	6	2026-11-25 14:15:19.000000 UTC	pid.8844.version.dll.0x17b3409a050.0x7fff17310000.dmp
+8844	DepotView.exe	0x7fff1ed60000	0x9e000	msvcrt.dll	C:\Windows\System32\msvcrt.dll	6	2026-11-25 14:15:19.000000 UTC	pid.8844.msvcrt.dll.0x17b3409a320.0x7fff1ed60000.dmp

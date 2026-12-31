@@ -1,0 +1,34 @@
+﻿Volatility 3 Framework 2.28.2
+
+PID	Process	Offset	Start VPN	End VPN	Tag	Protection	CommitCharge	PrivateMemory	Parent	File	File output
+
+8844	DepotView.exe	0xffffd90973d868c0	0x17b33ea0000	0x17b33ea0fff	Vad 	PAGE_READONLY	0	0	0x0	N/A	pid.8844.vad.0x17b33ea0000-0x17b33ea0fff.dmp
+8844	DepotView.exe	0xffffd90973d86460	0x17b33e40000	0x17b33e40fff	Vad 	PAGE_READONLY	0	0	0xffffd90973d868c0	N/A	pid.8844.vad.0x17b33e40000-0x17b33e40fff.dmp
+8844	DepotView.exe	0xffffd90974143680	0x7ffe5000	0x7ffe5fff	VadS	PAGE_READONLY	1	1	0xffffd90973d86460	N/A	pid.8844.vad.0x7ffe5000-0x7ffe5fff.dmp
+8844	DepotView.exe	0xffffd90974143950	0x7ffe0000	0x7ffe0fff	VadS	PAGE_READONLY	1	1	0xffffd90974143680	N/A	pid.8844.vad.0x7ffe0000-0x7ffe0fff.dmp
+8844	DepotView.exe	0xffffd90974143f90	0x550da00000	0x550dbfffff	VadS	PAGE_READWRITE	6	1	0xffffd90974143680	N/A	pid.8844.vad.0x550da00000-0x550dbfffff.dmp
+8844	DepotView.exe	0xffffd909741439f0	0x550d800000	0x550d9fffff	VadS	PAGE_READWRITE	3	1	0xffffd90974143f90	N/A	pid.8844.vad.0x550d800000-0x550d9fffff.dmp
+8844	DepotView.exe	0xffffd909742948a0	0x17b33e60000	0x17b33e7cfff	Vad 	PAGE_READONLY	0	0	0xffffd90973d86460	N/A	pid.8844.vad.0x17b33e60000-0x17b33e7cfff.dmp
+8844	DepotView.exe	0xffffd90973d86a00	0x17b33e50000	0x17b33e50fff	Vad 	PAGE_READONLY	0	0	0xffffd909742948a0	N/A	pid.8844.vad.0x17b33e50000-0x17b33e50fff.dmp
+8844	DepotView.exe	0xffffd90974143f40	0x17b33e90000	0x17b33e91fff	VadS	PAGE_READWRITE	2	1	0xffffd909742948a0	N/A	pid.8844.vad.0x17b33e90000-0x17b33e91fff.dmp
+8844	DepotView.exe	0xffffd90974294a80	0x17b33e80000	0x17b33e83fff	Vad 	PAGE_READONLY	0	0	0xffffd90974143f40	N/A	pid.8844.vad.0x17b33e80000-0x17b33e83fff.dmp
+8844	DepotView.exe	0xffffd909741443a0	0x7ff583940000	0x7ff585940fff	VadS	PAGE_READWRITE	1	1	0xffffd90973d868c0	N/A	pid.8844.vad.0x7ff583940000-0x7ff585940fff.dmp
+8844	DepotView.exe	0xffffd909741442b0	0x17b34090000	0x17b3418ffff	VadS	PAGE_READWRITE	12	1	0xffffd909741443a0	N/A	pid.8844.vad.0x17b34090000-0x17b3418ffff.dmp
+8844	DepotView.exe	0xffffd90973da2840	0x17b33ec0000	0x17b33f88fff	Vad 	PAGE_READONLY	0	0	0xffffd909741442b0	\Windows\System32\locale.nls	pid.8844.vad.0x17b33ec0000-0x17b33f88fff.dmp
+8844	DepotView.exe	0xffffd90973d875e0	0x17b33eb0000	0x17b33ebffff	Vad 	PAGE_READWRITE	0	0	0xffffd90973da2840	N/A	pid.8844.vad.0x17b33eb0000-0x17b33ebffff.dmp
+8844	DepotView.exe	0xffffd90974148bd0	0x17b33f90000	0x17b33fa9fff	VadS	PAGE_READWRITE	1	1	0xffffd90973da2840	N/A	pid.8844.vad.0x17b33f90000-0x17b33fa9fff.dmp
+8844	DepotView.exe	0xffffd90974146240	0x17b33fb0000	0x17b33fb0fff	VadS	PAGE_READWRITE	1	1	0xffffd90974148bd0	N/A	pid.8844.vad.0x17b33fb0000-0x17b33fb0fff.dmp
+8844	DepotView.exe	0xffffd90973da3240	0x7ff483820000	0x7ff48391ffff	Vad 	PAGE_READONLY	0	0	0xffffd909741442b0	N/A	pid.8844.vad.0x7ff483820000-0x7ff48391ffff.dmp
+8844	DepotView.exe	0xffffd90974147eb0	0x17b34370000	0x17b3437ffff	VadS	PAGE_READWRITE	7	1	0xffffd90973da3240	N/A	pid.8844.vad.0x17b34370000-0x17b3437ffff.dmp
+8844	DepotView.exe	0xffffd90974279280	0x17b34380000	0x17b346b7fff	Vad 	PAGE_READONLY	0	0	0xffffd90974147eb0	\Windows\Globalization\Sorting\SortDefault.nls	pid.8844.vad.0x17b34380000-0x17b346b7fff.dmp
+8844	DepotView.exe	0xffffd90974144030	0x7ff483920000	0x7ff58393ffff	VadS	PAGE_READWRITE	0	1	0xffffd90973da3240	N/A	Error outputting file
+8844	DepotView.exe	0xffffd90974295980	0x7fff1b400000	0x7fff1b48ffff	Vad 	PAGE_EXECUTE_WRITECOPY	5	0	0xffffd909741443a0	\Windows\System32\apphelp.dll	pid.8844.vad.0x7fff1b400000-0x7fff1b48ffff.dmp
+8844	DepotView.exe	0xffffd90974293900	0x7ff63fd20000	0x7ff63fd26fff	Vad 	PAGE_EXECUTE_WRITECOPY	2	0	0xffffd90974295980	\Users\clara.frost\AppData\Local\CypherCreek\DepotView\DepotView.exe	pid.8844.vad.0x7ff63fd20000-0x7ff63fd26fff.dmp
+8844	DepotView.exe	0xffffd90974292e60	0x7ff585960000	0x7ff585982fff	Vad 	PAGE_READONLY	0	0	0xffffd90974293900	N/A	pid.8844.vad.0x7ff585960000-0x7ff585982fff.dmp
+8844	DepotView.exe	0xffffd90974293e00	0x7ff585950000	0x7ff585950fff	Vad 	PAGE_READONLY	0	0	0xffffd90974292e60	N/A	pid.8844.vad.0x7ff585950000-0x7ff585950fff.dmp
+8844	DepotView.exe	0xffffd90974283640	0x7fff00690000	0x7fff00696fff	Vad 	PAGE_EXECUTE_WRITECOPY	2	0	0xffffd90974293900	\Users\clara.frost\AppData\Local\CypherCreek\DepotView\version.dll	pid.8844.vad.0x7fff00690000-0x7fff00696fff.dmp
+8844	DepotView.exe	0xffffd90974297320	0x7fff17310000	0x7fff17319fff	Vad 	PAGE_EXECUTE_WRITECOPY	2	0	0xffffd90974283640	\Windows\System32\version.dll	pid.8844.vad.0x7fff17310000-0x7fff17319fff.dmp
+8844	DepotView.exe	0xffffd90973d86780	0x7fff1f270000	0x7fff1f32cfff	Vad 	PAGE_EXECUTE_WRITECOPY	7	0	0xffffd90974295980	\Windows\System32\kernel32.dll	pid.8844.vad.0x7fff1f270000-0x7fff1f32cfff.dmp
+8844	DepotView.exe	0xffffd90973d874a0	0x7fff1dd50000	0x7fff1e01dfff	Vad 	PAGE_EXECUTE_WRITECOPY	9	0	0xffffd90973d86780	\Windows\System32\KernelBase.dll	pid.8844.vad.0x7fff1dd50000-0x7fff1e01dfff.dmp
+8844	DepotView.exe	0xffffd90974297780	0x7fff1ed60000	0x7fff1edfdfff	Vad 	PAGE_EXECUTE_WRITECOPY	10	0	0xffffd90973d874a0	\Windows\System32\msvcrt.dll	pid.8844.vad.0x7fff1ed60000-0x7fff1edfdfff.dmp
+8844	DepotView.exe	0xffffd909742934a0	0x7fff20490000	0x7fff20687fff	Vad 	PAGE_EXECUTE_WRITECOPY	16	0	0xffffd90973d86780	\Windows\System32\ntdll.dll	pid.8844.vad.0x7fff20490000-0x7fff20687fff.dmp

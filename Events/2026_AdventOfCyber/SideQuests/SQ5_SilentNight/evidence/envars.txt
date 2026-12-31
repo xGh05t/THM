@@ -1,0 +1,44 @@
+﻿Volatility 3 Framework 2.28.2
+
+PID	Process	Block	Variable	Value
+
+8844	DepotView.exe	0x17b34091cf0	ALLUSERSPROFILE	C:\ProgramData
+8844	DepotView.exe	0x17b34091cf0	APPDATA	C:\Users\clara.frost\AppData\Roaming
+8844	DepotView.exe	0x17b34091cf0	CommonProgramFiles	C:\Program Files\Common Files
+8844	DepotView.exe	0x17b34091cf0	CommonProgramFiles(x86)	C:\Program Files (x86)\Common Files
+8844	DepotView.exe	0x17b34091cf0	CommonProgramW6432	C:\Program Files\Common Files
+8844	DepotView.exe	0x17b34091cf0	COMPUTERNAME	CLARA-LAPTOP
+8844	DepotView.exe	0x17b34091cf0	ComSpec	C:\Windows\system32\cmd.exe
+8844	DepotView.exe	0x17b34091cf0	DEPOT_SESSION	CC7F-4E2A-91D3
+8844	DepotView.exe	0x17b34091cf0	DriverData	C:\Windows\System32\Drivers\DriverData
+8844	DepotView.exe	0x17b34091cf0	FPS_BROWSER_APP_PROFILE_STRING	Internet Explorer
+8844	DepotView.exe	0x17b34091cf0	FPS_BROWSER_USER_PROFILE_STRING	Default
+8844	DepotView.exe	0x17b34091cf0	HOMEDRIVE	C:
+8844	DepotView.exe	0x17b34091cf0	HOMEPATH	\Users\clara.frost
+8844	DepotView.exe	0x17b34091cf0	LOCALAPPDATA	C:\Users\clara.frost\AppData\Local
+8844	DepotView.exe	0x17b34091cf0	LOGONSERVER	\\CLARA-LAPTOP
+8844	DepotView.exe	0x17b34091cf0	NUMBER_OF_PROCESSORS	4
+8844	DepotView.exe	0x17b34091cf0	OneDrive	C:\Users\clara.frost\OneDrive
+8844	DepotView.exe	0x17b34091cf0	OS	Windows_NT
+8844	DepotView.exe	0x17b34091cf0	Path	C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Users\clara.frost\AppData\Local\Microsoft\WindowsApps;
+8844	DepotView.exe	0x17b34091cf0	PATHEXT	.COM;.EXE;.BAT;.CMD;.VBS;.VBE;.JS;.JSE;.WSF;.WSH;.MSC
+8844	DepotView.exe	0x17b34091cf0	PROCESSOR_ARCHITECTURE	AMD64
+8844	DepotView.exe	0x17b34091cf0	PROCESSOR_IDENTIFIER	AMD64 Family 25 Model 97 Stepping 2, AuthenticAMD
+8844	DepotView.exe	0x17b34091cf0	PROCESSOR_LEVEL	25
+8844	DepotView.exe	0x17b34091cf0	PROCESSOR_REVISION	6102
+8844	DepotView.exe	0x17b34091cf0	ProgramData	C:\ProgramData
+8844	DepotView.exe	0x17b34091cf0	ProgramFiles	C:\Program Files
+8844	DepotView.exe	0x17b34091cf0	ProgramFiles(x86)	C:\Program Files (x86)
+8844	DepotView.exe	0x17b34091cf0	ProgramW6432	C:\Program Files
+8844	DepotView.exe	0x17b34091cf0	PSModulePath	C:\Program Files\WindowsPowerShell\Modules;C:\Windows\system32\WindowsPowerShell\v1.0\Modules
+8844	DepotView.exe	0x17b34091cf0	PUBLIC	C:\Users\Public
+8844	DepotView.exe	0x17b34091cf0	SESSIONNAME	Console
+8844	DepotView.exe	0x17b34091cf0	SystemDrive	C:
+8844	DepotView.exe	0x17b34091cf0	SystemRoot	C:\Windows
+8844	DepotView.exe	0x17b34091cf0	TEMP	C:\Users\CLARA~1.FRO\AppData\Local\Temp
+8844	DepotView.exe	0x17b34091cf0	TMP	C:\Users\CLARA~1.FRO\AppData\Local\Temp
+8844	DepotView.exe	0x17b34091cf0	USERDOMAIN	CLARA-LAPTOP
+8844	DepotView.exe	0x17b34091cf0	USERDOMAIN_ROAMINGPROFILE	CLARA-LAPTOP
+8844	DepotView.exe	0x17b34091cf0	USERNAME	clara.frost
+8844	DepotView.exe	0x17b34091cf0	USERPROFILE	C:\Users\clara.frost
+8844	DepotView.exe	0x17b34091cf0	windir	C:\Windows

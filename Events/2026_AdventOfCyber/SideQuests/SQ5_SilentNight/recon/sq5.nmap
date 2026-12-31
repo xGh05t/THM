@@ -1,0 +1,52 @@
+# Nmap 7.991 scan initiated Wed Dec 30 17:50:51 2026 as: /usr/lib/nmap/nmap --privileged -vvv -p 3389 -4 -Pn -n -sV -sC -oN sq5.nmap 10.66.178.114
+Nmap scan report for 10.66.178.114
+Host is up, received user-set (0.032s latency).
+Scanned at 2026-12-30 17:50:52 EST for 11s
+
+PORT     STATE SERVICE       REASON          VERSION
+3389/tcp open  ms-wbt-server syn-ack ttl 126 Microsoft Terminal Services
+| ssl-cert: Subject: commonName=THM-SILENT
+| Issuer: commonName=THM-SILENT
+| Public Key type: rsa
+| Public Key bits: 2048
+| Signature Algorithm: sha256WithRSAEncryption
+| Not valid before: 2026-11-25T07:18:32
+| Not valid after:  2027-05-27T07:18:32
+| MD5:     9bb0 8a28 c932 b6fd 1849 5602 fe37 2007
+| SHA-1:   0fbd 1eeb 7c66 a2a8 7901 dc75 fceb 478d aa2f d74f
+| SHA-256: 532d ae8b c761 b2b5 3dc8 6216 68e8 2c82 c838 ff2c 910e ebf8 f99b 3112 3a5e 8740
+| -----BEGIN CERTIFICATE-----
+| MIIC2DCCAcCgAwIBAgIQdAhNIaN+YYhNflyOh+RGvDANBgkqhkiG9w0BAQsFADAV
+| MRMwEQYDVQQDEwpUSE0tU0lMRU5UMB4XDTI2MTEyNTA3MTgzMloXDTI3MDUyNzA3
+| MTgzMlowFTETMBEGA1UEAxMKVEhNLVNJTEVOVDCCASIwDQYJKoZIhvcNAQEBBQAD
+| ggEPADCCAQoCggEBAMLtGDotPRXJ69UbnY3KS2GgHabkqGzf7+Ti6wwjViSaePHp
+| QB+jG/Zt3b3z7y+SvA/R2lupUGDufmBCJGPQWuU0Vq5yvXJhLB4RyYajFN7nufhh
+| XXjgTlBkJUBRWdKHxMizdQLwuoqn1znYAlKcnEAHvzu1tpp5f2LkzF4eD0JRH33e
+| lnhJr/d3pB3VEHqdoOOo3TcclwDm8jRTwdx0A2Jo3Bc0sxygsCVxPHaQT9JbL4gk
+| VfGnN2F4l8pDUgBFpanKsxklKhZRmxpqbyevhcHOIjtJTusiI1QlPXKHI39pbxBU
+| K49nMIV896kYLJycbBX5beTOHntysbO27zobd3UCAwEAAaMkMCIwEwYDVR0lBAww
+| CgYIKwYBBQUHAwEwCwYDVR0PBAQDAgQwMA0GCSqGSIb3DQEBCwUAA4IBAQCxmbE8
+| r5EZaoct3GoDsnRjm9Jo0jAX9lc7u7S8O6rs5BIn9ln3JphRYX8Ojcqu6szTYNqq
+| ssiu7Xrzpk9mK6NITy9a5xSYy3Veq8dm4116m/jyG7JwLrjX5IRXr3qY5+Yuadm1
+| UVLcFh7Dtct9HYTGpdaIOTqDg6dkW4HDFmZPMaRqDbzKXCRa9M5yKZRSyXJLHWnC
+| nTd70+yucWx8ePsoC7MqxWnUFe/W840+ay4xCrDa3ALjIk85G0PHBVhxeV9j9ZCD
+| pdXB9eKP4qQGu0tVSxfG00rusAfBi7GET6nvLsw4TGIlLcVfupW+uiX6mDqSC9Gf
+| hYZs6jnFCrG6ZJHr
+|_-----END CERTIFICATE-----
+|_ssl-date: 2026-12-30T22:51:03+00:00; 0s from scanner time.
+| rdp-ntlm-info: 
+|   Target_Name: THM-SILENT
+|   NetBIOS_Domain_Name: THM-SILENT
+|   NetBIOS_Computer_Name: THM-SILENT
+|   DNS_Domain_Name: THM-SILENT
+|   DNS_Computer_Name: THM-SILENT
+|   Product_Version: 10.0.17763
+|_  System_Time: 2026-12-30T22:50:59+00:00
+Service Info: OS: Windows; CPE: cpe:/o:microsoft:windows
+
+Host script results:
+|_clock-skew: mean: 0s, deviation: 0s, median: 0s
+
+Read data files from: /usr/share/nmap
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Wed Dec 30 17:51:03 2026 -- 1 IP address (1 host up) scanned in 12.03 seconds

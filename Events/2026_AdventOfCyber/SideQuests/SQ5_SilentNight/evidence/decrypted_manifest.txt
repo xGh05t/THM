@@ -1,0 +1,33 @@
+SQ5: Silent Night - decrypted C2 exchange
+Client : 10.0.0.15:49763 (Clara's laptop)
+Server : 192.168.1.141:443 (silent-night.thm)
+Time   : 2026-11-25 19:22:23 UTC
+Cipher : TLS_RSA_WITH_AES_128_GCM_SHA256
+Method : 1024-bit RSA key factored with Fermat (p and q too close)
+
+
+===================================================================
+Follow: http,ascii
+Filter: tcp.stream eq 84
+Node 0: 10.0.0.15:49763
+Node 1: 192.168.1.141:443
+95
+GET /manifest/latest HTTP/1.1
+Host: silent-night.thm
+User-Agent: curl/7.83.1
+Accept: */*
+
+
+	128
+HTTP/1.1 200 OK
+Date: Wed, 25 Nov 2026 19:22:24 GMT
+Content-Type: application/json
+Content-Length: 177
+Connection: close
+
+
+	177
+{"depot": "Cypher Creek Supply Depot", "manifest": "2.3", "cipher": "rc4", "key": "depot token", "encoding": "hex", "sealed": "dc1d91063867819b6ed4940a6eba2dede7b7a87c35058190"}
+===================================================================
+
+TODO: find the depot token in memory.mem, then RC4-decrypt 'sealed'
